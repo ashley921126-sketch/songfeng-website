@@ -1,0 +1,10 @@
+/* Each story fragment enters once; the browser keeps control of scrolling. */
+[data-scroll-reveal="shown"] {
+  transition: opacity 720ms ease, transform 720ms cubic-bezier(.2,.65,.25,1);
+}
+[data-scroll-reveal="pending"] { opacity:0; transform:translateY(28px); }
+[data-scroll-reveal="shown"] { opacity:1; transform:none; }
+[data-scroll-reveal="instant"] { opacity:1; transform:none; transition:none; }
+@media (prefers-reduced-motion:reduce), print {
+  [data-scroll-reveal] { opacity:1; transform:none; transition:none; }
+}

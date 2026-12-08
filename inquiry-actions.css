@@ -1,0 +1,103 @@
+#inquiry-form .inquiry-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+#inquiry-form .inquiry-actions > .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 48px;
+  margin: 0;
+  gap: 8px;
+  padding: 8px 10px;
+  text-align: center;
+}
+#inquiry-form .inquiry-actions > .open-line {
+  color: var(--pine);
+  border: 1px solid var(--pine);
+  background: transparent;
+}
+#inquiry-form .inquiry-actions > .open-line:hover {
+  background: #edf0e4;
+}
+@media (max-width: 480px) {
+  #inquiry-form .inquiry-actions { grid-template-columns: minmax(0, 1fr); }
+}
+#inquiry-result .inquiry-result-actions { margin-top: 16px; }
+
+.inquiry-choice {
+  margin-top: 18px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  background: #fcfbf5;
+  color: var(--pine);
+  font: 16px/1.65 var(--body);
+}
+
+.inquiry-choice-toggle, .inquiry-choice-options > label:not(.inquiry-product-note), .inquiry-product-category > label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding-block: 6px;
+  cursor: pointer;
+}
+
+.inquiry-choice-toggle { font-weight: 650; }
+.inquiry-choice-toggle small {
+  margin-inline-start: 5px;
+  color: var(--muted);
+  font-size: .875rem;
+  font-weight: 400;
+}
+
+#inquiry-form .inquiry-choice input[type="checkbox"] {
+  flex: 0 0 auto;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--pine);
+}
+
+.inquiry-choice-options {
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0 0 6px 27px;
+  border: 0;
+}
+
+.inquiry-choice-options legend {
+  padding: 0;
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+.inquiry-choice-options > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  color: var(--pine);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.inquiry-choice + .inquiry-choice { margin-top: 8px; }
+.inquiry-choice + .notes-label { margin-top: 14px; }
+
+.inquiry-product-categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr));
+  gap: 8px 14px;
+  padding-block: 8px 12px;
+}
+
+.inquiry-product-category > p {
+  margin: 0;
+  font-weight: 650;
+}
+
+.inquiry-product-note { display: grid; gap: 4px; }
+.inquiry-product-note input { width: 100%; }

@@ -1,0 +1,8 @@
+
+.longtian-atlas-page .atlas-heading { grid-template-columns: minmax(0, 1fr) minmax(290px, 370px); gap: clamp(28px, 4vw, 60px); }
+.atlas-location.atlas-region-location { display: flex; flex-direction: column; align-items: stretch; gap: 8px; width: 100%; }
+.atlas-location.atlas-region-location > img { width: 100%; height: 285px; object-fit: contain; object-position: center; }
+.atlas-location.atlas-region-location figcaption { display: flex; flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; padding-inline: 12px; color: #63745c; font-size: 12px; }
+.atlas-location.atlas-region-location figcaption a { font-size: 11px; }
+@media (max-width: 900px) and (min-width: 761px) { .longtian-atlas-page .atlas-heading { grid-template-columns: minmax(0, 1fr) 280px; gap: 25px; } .atlas-location.atlas-region-location > img { height: 245px; } }
+@media (max-width: 760px) { .longtian-atlas-page .atlas-heading { grid-template-columns: minmax(0, 1fr); } .atlas-location.atlas-region-location { max-width: 390px; margin-inline: auto; } .atlas-location.atlas-region-location > img { height: 270px; } }

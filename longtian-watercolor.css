@@ -1,0 +1,125 @@
+.longtian-page .watercolor-cover {
+  position: relative;
+  isolation: isolate;
+  min-height: 410px;
+  overflow: hidden;
+  background: #d9dfc5;
+}
+.longtian-page .watercolor-cover .watercolor-road {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 54% 68%;
+}
+.longtian-page .watercolor-cover figcaption {
+  position: absolute;
+  z-index: 1;
+  inset: auto auto 16px 16px;
+  margin: 0;
+  padding: 4px 8px;
+  color: #2c4536;
+  background: #faf2dc;
+  font-size: 13px;
+}
+.watercolor-postcard {
+  position: absolute;
+  inset: auto 7% 10% auto;
+  width: 46%;
+  aspect-ratio: 3 / 2;
+  border: clamp(5px, 1vw, 12px) solid #f4ebd5;
+  box-shadow: 0 8px 26px #142f2480;
+  transform: rotate(-4deg);
+  overflow: hidden;
+}
+.watercolor-postcard .postcard-mountains,
+.watercolor-divider .divider-landscape {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.watercolor-postcard .watercolor-balloon,
+.watercolor-divider .watercolor-balloon {
+  position: absolute;
+  display: block;
+  height: auto;
+  object-fit: contain;
+}
+.watercolor-postcard .balloon-amber { width: 12%; left: 57%; top: 14%; }
+.watercolor-postcard .balloon-green { width: 7%; left: 76%; top: 19%; }
+.watercolor-divider {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  height: clamp(140px, 20vw, 240px);
+  margin: clamp(20px, 4vw, 48px) 0;
+  scroll-margin-top: 16px;
+  background: #d5dec5;
+  clip-path: polygon(0 3%, 11% 1%, 25% 4%, 47% 2%, 72% 4%, 91% 1%, 100% 3%, 100% 97%, 83% 99%, 63% 97%, 43% 99%, 15% 96%, 0 99%);
+}
+html:has(.watercolor-divider:target) { scroll-behavior: auto; }
+.watercolor-valley .divider-landscape { object-position: 60% 52%; }
+.watercolor-valley .balloon-amber { width: clamp(28px, 4.5vw, 58px); top: 11%; left: 70%; }
+.watercolor-valley .balloon-green { width: clamp(17px, 2.9vw, 39px); top: 17%; left: 81%; }
+.watercolor-trees { height: clamp(100px, 14vw, 176px); }
+.watercolor-trees .divider-landscape { object-position: 53% 23%; }
+
+@media (max-width: 760px) {
+  .longtian-page .experience-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0 8px;
+    padding: 9px 16px 0;
+  }
+  .longtian-page .experience-header .brand { grid-row: 1; grid-column: 1; gap: 5px; }
+  .longtian-page .experience-header .brand .logo-mark { flex: 0 0 31px; width: 31px; height: 43px; }
+  .longtian-page .experience-header .brand .logo-mark img { left: -10px; top: -1px; width: 51px; height: 45px; }
+  .longtian-page .experience-header .brand .brand-name img { width: clamp(86px, 27vw, 133px); }
+  .longtian-page .experience-header > .button {
+    grid-row: 1;
+    grid-column: 2;
+    width: auto;
+    min-height: 44px;
+    padding: 7px 9px;
+    font-size: 12px;
+  }
+  .longtian-page .experience-header nav {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+    gap: 18px;
+    font-size: 14px;
+  }
+  .longtian-page .experience-breadcrumb { padding: 7px 16px; font-size: 13px; }
+  .longtian-page .experience-detail-hero { grid-template-columns: minmax(0, 1fr); }
+  .longtian-page .experience-hero-copy { display: contents; }
+  .longtian-page .experience-hero-copy > * { grid-column: 1; }
+  .longtian-page .experience-hero-copy > .brand-eyebrow { display: none; }
+  .longtian-page .experience-hero-copy > .experience-status {
+    grid-row: 1;
+    justify-self: start;
+    margin: 15px 16px 0;
+    font-size: 12px;
+  }
+  .longtian-page .experience-hero-copy h1 { grid-row: 2; margin: 3px 16px 1px; }
+  .longtian-page .experience-hero-copy > p.experience-subtitle {
+    grid-row: 3;
+    margin: 0 16px 12px;
+    font-size: 17px;
+  }
+  .longtian-page .experience-hero-copy > p:last-child {
+    grid-row: 5;
+    padding: 14px 16px 17px;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+  .longtian-page .watercolor-cover { grid-row: 4; min-height: 0; aspect-ratio: 4 / 3; }
+  .longtian-page .watercolor-cover .watercolor-road { object-position: 54% 70%; }
+  .watercolor-postcard { width: 49%; inset: auto 6% 11% auto; }
+}

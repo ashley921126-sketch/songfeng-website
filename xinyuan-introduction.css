@@ -1,0 +1,17 @@
+.partner-editorial .xinyuan-brand-story {
+  margin-block: 20px;
+}
+
+.partner-editorial .xinyuan-brand-story p {
+  max-width: 38em;
+  margin-block: 0 8px;
+}
+
+.partner-editorial .partner-feature-intro .xinyuan-order-note {
+  max-width: 44em;
+  margin: 0 0 14px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 16px;
+}

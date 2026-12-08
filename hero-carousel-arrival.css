@@ -1,0 +1,15 @@
+
+.exterior-home > .arrival-carousel::before { content: ""; display: block; width: 100%; aspect-ratio: 1448 / 1086; }
+.exterior-home > .arrival-carousel .hero-carousel-track { inset: clamp(12px, 1.8vw, 30px); }
+.exterior-home > .arrival-carousel .hero-slide:first-child { object-fit: contain; object-position: center; }
+.exterior-home > .arrival-carousel > figcaption { top: auto; right: clamp(12px, 1.8vw, 30px); bottom: clamp(12px, 1.8vw, 30px); max-width: calc(100% - 32px); padding: 8px 12px; }
+.about-carousel-band.about-carousel-band--text { grid-template-columns: minmax(0, 1fr); }
+.about-carousel-band--text .about-carousel-copy { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 16px 40px; padding: clamp(22px, 3vw, 38px); }
+.about-carousel-band--text .about-carousel-copy > .hero-eyebrow { grid-column: 1 / -1; margin-bottom: 0; }
+.about-carousel-band--text .about-carousel-copy > h2 { font-size: clamp(26px, 3vw, 38px); }
+.about-carousel-band--text .about-carousel-copy > p:last-child { margin: 0; }
+@media (max-width: 760px) {
+  .about-carousel-band--text .about-carousel-copy { grid-template-columns: minmax(0,1fr); gap: 18px; }
+  .about-carousel-band--text .about-carousel-copy > p:last-child { font-size: 16px; }
+  .exterior-home > .arrival-carousel > figcaption { padding: 6px 9px; }
+}

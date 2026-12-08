@@ -1,10 +1,33 @@
 <!doctype html>
 <html lang="zh-Hant"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#243f34">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#314a35">
 <meta name="description" content="在鹿野，住進慢一點的日子。松風民宿位於台東鹿野龍田村，邀請你走訪龍田的自然與在地生活。">
 <title>松風民宿｜在鹿野，住進慢一點的日子。</title>
-<link rel="icon" href="assets/pine.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
-</head><body>
+<link rel="icon" href="assets/songfeng-logo-transparent.png" type="image/png"><link rel="stylesheet" href="fonts.css?v=coverage-v1"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="brand.css"><link rel="stylesheet" href="experiences.css"><script src="site-controls.js?v=optional-inquiries-v1-deeplink-v1" defer></script><script src="app.js?v=unavailable-towels-cross" defer></script>
+<link rel="stylesheet" href="scroll-reveal.css">
+<link rel="stylesheet" href="home-watercolor.css">
+<link rel="stylesheet" href="site-scenes.css">
+<link rel="stylesheet" href="longtian-home-map.css">
+<link rel="stylesheet" href="amenity-cabinet.css"><script src="amenity-cabinet.js" defer></script>
+<script src="scroll-reveal.js" defer></script>
+<link rel="stylesheet" href="room-facilities.css?v=unavailable-towels-cross">
+<link rel="stylesheet" href="experience-art.css?v=parallel-routes">
+<link rel="stylesheet" href="inquiry-actions.css?v=optional-inquiries-v1">
+<link rel="stylesheet" href="exterior-home.css?v=route-layout-5">
+<script src="hero-carousel-arrival.js?v=arrival-v142" defer></script>
+<link rel="stylesheet" href="longtian-open-copy.css?v=open-copy-v138">
+
+<link rel="preload" href="assets/fonts/noto-sans-tc-core-coverage-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/wenkai-tc-core-coverage-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="hero-carousel-arrival.css?v=arrival-v142">
+<link rel="stylesheet" href="nature-audio.css">
+<script src="nature-audio.js" defer></script>
+</head><body class="journal-home">
+<div id="site-intro" class="site-intro" role="dialog" aria-modal="true" aria-label="松風開場動畫" hidden>
+<video id="intro-video" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+<button id="intro-skip" type="button">跳過動畫 <span aria-hidden="true">→</span></button>
+</div>
+<script src="intro.js?v=deeplink-v1" defer></script>
 <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
 <symbol id="i-leaf" viewBox="0 0 48 48"><path d="M9 43 32 13M18 30C5 21 9 9 13 7c6 7 6 13 2 20M26 21C25 6 38 4 43 5c-1 11-7 15-17 16M18 32c11-10 19-7 23-3-6 5-13 7-23 3"/></symbol>
 <symbol id="i-mountain" viewBox="0 0 48 48"><path d="m3 35 12-19 8 11 10-23 12 32M15 16l3-2 5 9M31 10l3 5"/></symbol>
@@ -14,21 +37,317 @@
 <symbol id="i-quiet" viewBox="0 0 48 48"><path d="M5 18h10L28 8v33L15 30H5zM34 17q10 7 0 14M4 44 44 4"/></symbol>
 <symbol id="i-food" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20"/><path d="M13 11v12q3 5 6 0V11M16 11v28M29 11q-7 12 0 14h4M33 11v28M7 7l34 34"/></symbol>
 <symbol id="i-car" viewBox="0 0 48 48"><path d="m8 20 5-12h22l5 12M7 20h34q4 0 4 5v10H3V25q0-5 4-5Z"/><circle cx="12" cy="35" r="5"/><circle cx="36" cy="35" r="5"/></symbol>
+
+<symbol id="brand-tunnel" viewBox="0 0 80 80"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 52V37m9 8V26m10 12V18m11 14V12m11 26V18m11 27V26m10 26V37M25 68l15-16 15 16M40 52v9m0 8v4"/></g></symbol>
+<symbol id="brand-leaf" viewBox="0 0 80 80"><g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M40 70V41M40 53C21 51 16 39 15 26c16 2 25 12 25 27Zm0 8c0-19 11-29 27-31-2 18-11 28-27 31Z"/></g><circle cx="44" cy="17" r="7" fill="var(--wood)"/></symbol>
+<symbol id="brand-balloon" viewBox="0 0 80 80"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M29 55C22 45 14 37 14 26a26 26 0 0 1 52 0c0 11-8 19-15 29Zm11-55c-21 13-15 36-6 55m6-55c21 13 15 36 6 55M40 0v55M32 59h16l-3 13H35Z"/></g><path d="M32 59h16l-3 13H35Z" fill="var(--wood)"/></symbol>
+<symbol id="brand-wind" viewBox="0 0 80 80"><g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><path d="M16 28h20c17 0 13 16 32 16M7 40h18c19 0 14 16 38 16M14 53h12c14 0 16 16 33 13"/></g><circle cx="61" cy="22" r="8" fill="var(--wood)"/></symbol>
+<symbol id="brand-pineapple" viewBox="0 0 80 80"><g stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M40 27 25 13l12 4 3-15 4 15 12-4-16 14Z"/><path d="M40 29c-16 0-20 13-20 25s6 21 20 21 20-9 20-21-4-25-20-25Z" stroke="var(--wood)"/><path d="m26 34 31 30M22 46l27 27M32 30l27 26M54 34 23 64m35-18L31 73m17-43L21 56" stroke="var(--wood)"/></g></symbol>
 </defs></svg>
 <a href="#main" class="skip-link">跳至主要內容</a>
 <div class="announcement"><span>—　坐落在台東鹿野的靜謐民宿，邀請你放慢步調，感受山風與田野。　—</span><button data-open="guide-dialog">預訂前請詳閱住宿須知</button></div>
-<header class="site-header"><a class="brand" href="#home" aria-label="松風民宿首頁"><img src="assets/pine.svg" alt="" width="68" height="58"><span>松風<small>民宿</small></span></a><button class="menu-toggle" aria-controls="navigation" aria-expanded="false">選單 <span aria-hidden="true">☰</span></button><nav id="navigation" aria-label="主要導覽"><a href="#story">關於松風</a><a href="#rooms">房型介紹</a><a href="#luye">周邊生活</a><button data-open="guide-dialog">住宿須知</button><button data-open="travel-dialog">交通資訊</button><button class="button wood" data-open="inquiry-dialog">詢問空房</button></nav></header>
+<header class="site-header"><a class="brand" href="#home" aria-label="松風民宿首頁"><span class="logo-mark" aria-hidden="true"><img src="assets/songfeng-logo-transparent.png" alt="" width="1342" height="1172"></span><span class="brand-name"><img src="assets/songfeng-wordmark.png" alt="松風民宿" width="2095" height="750"></span></a><button class="menu-toggle" aria-controls="navigation" aria-expanded="false">選單 <span aria-hidden="true">☰</span></button><nav id="navigation" aria-label="主要導覽"><a href="#story">關於松風</a><a href="#rooms">房型與價格</a><a href="#luye">龍田慢行</a><a href="xinyuan.html">合作品牌・忻願</a><a href="#guest-faq">住宿資訊</a><a href="guest-faq.html">常見提問</a><button data-open="contact-dialog" aria-haspopup="dialog" aria-controls="contact-dialog">聯絡我們</button><button class="button wood" data-open="inquiry-dialog">詢問空房</button></nav></header>
 <main id="main">
-<section class="hero" id="home" aria-labelledby="hero-title"><div class="hero-copy"><h1 id="hero-title">在鹿野，<br><span>住進慢一點的日子。</span></h1><p>從松風出發，走訪龍田的自然與在地生活。<br>回到房間，享受安靜的夜晚。</p><div class="hero-actions"><a class="button cream" href="#rooms">查看房型與價格 <span aria-hidden="true">→</span></a><a class="story-link" href="#story">讀松風的故事 <span aria-hidden="true">—</span></a></div><img class="pine-decoration" src="assets/pine.svg" alt="" aria-hidden="true"></div><figure class="hero-image"><svg class="reference-photo" viewBox="433 104 591 346" preserveAspectRatio="xMidYMid slice" role="img" aria-label="參考圖片中的鹿野自然氛圍示意，非民宿實景"><image href="assets/homepage-reference.png" width="1024" height="1536"/></svg><figcaption>氛圍示意圖・非民宿實景</figcaption></figure></section>
-<section class="values" aria-label="松風的生活方式"><div><svg class="icon"><use href="#i-leaf"/></svg><p><strong>安靜住宿</strong><span>遠離喧囂，享受純粹的休息時光。</span></p></div><div><svg class="icon"><use href="#i-mountain"/></svg><p><strong>走進龍田生活</strong><span>田野、山景、在地人文，慢下來體驗。</span></p></div><div><svg class="icon"><use href="#i-tree"/></svg><p><strong>木質自然空間</strong><span>簡單舒適，與自然相處的住宿空間。</span></p></div></section>
-<section id="rooms" class="rooms section" aria-labelledby="rooms-title"><div class="center-heading"><h2 id="rooms-title">住下來，讓日子有空白。</h2><span class="heading-rule"></span><p>簡單的空間，剛好的舒適，在鹿野，找到屬於自己的節奏。</p></div><div class="room-grid"><article class="room-card"><div class="photo-placeholder"><svg class="photo-icon" aria-hidden="true"><use href="#i-photo"/></svg><p>雙人房實景照片位置</p></div><div class="room-info"><div><h3>雙人房</h3><p>適合情侶或好友，享受安靜自在的兩人時光。</p></div><button data-open="inquiry-dialog" data-room="雙人房" aria-label="詢問雙人房空房，NT$2,000／晚"><span class="price">NT$2,000<small>／晚</small></span><span class="arrow" aria-hidden="true">→</span></button></div></article><article class="room-card"><div class="photo-placeholder"><svg class="photo-icon" aria-hidden="true"><use href="#i-photo"/></svg><p>四人房實景照片位置</p></div><div class="room-info"><div><h3>四人上下舖房</h3><p>上下舖床位，讓簡單的旅行有一處歇息。</p></div><button data-open="inquiry-dialog" data-room="單人床位" aria-label="詢問單人床位空房，NT$700／床"><span class="price">NT$700<small>／床</small></span><span class="arrow" aria-hidden="true">→</span></button></div></article></div></section>
-<section id="story" class="story" aria-labelledby="story-title"><figure class="story-image"><svg class="reference-photo" viewBox="0 955 345 188" preserveAspectRatio="xMidYMid slice" role="img" aria-label="參考圖中的松針氛圍示意"><image href="assets/homepage-reference.png" width="1024" height="1536"/></svg></figure><div class="story-copy"><h2 id="story-title">一個名字，一段剛好吹來的風。</h2><span class="heading-rule"></span><p>「五月賣松風，人間恐無價。」這句詩，成了松風的名字。<br>在鹿野，松風讓自然走進日常，也讓生活慢了下來。<br>我們希望，這裡是一個讓你放慢腳步、感受自然與生活的地方。</p></div><div class="story-poem" aria-hidden="true">五月賣松風，<br>人間恐無價。</div><img class="pine-decoration" src="assets/pine.svg" alt="" aria-hidden="true"></section>
-<section id="luye" class="local section" aria-labelledby="luye-title"><div class="local-heading"><h2 id="luye-title">走出房門，遇見鹿野的日常。</h2><a href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E9%B9%BF%E9%87%8E%E9%BE%8D%E7%94%B0%E6%9D%91" target="_blank" rel="noopener noreferrer">探索更多鹿野 <span aria-hidden="true">→</span></a></div><div class="local-grid"><a class="local-card" href="https://www.google.com/maps/search/?api=1&query=%E9%B9%BF%E9%87%8E%E9%AB%98%E5%8F%B0" target="_blank" rel="noopener noreferrer"><figure><svg class="reference-photo" viewBox="33 1202 308 112" preserveAspectRatio="xMidYMid slice" role="img" aria-label="參考圖中的草坡山景示意"><image href="assets/homepage-reference.png" width="1024" height="1536"/></svg></figure><div><h3>鹿野高台</h3><p>遼闊的草坡，俯瞰縱谷的壯闊風景。</p><span aria-hidden="true">→</span></div></a><a class="local-card" href="https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E7%94%B0%E6%9D%91" target="_blank" rel="noopener noreferrer"><figure><svg class="reference-photo" viewBox="360 1202 308 112" preserveAspectRatio="xMidYMid slice" role="img" aria-label="參考圖中的龍田田野氛圍示意"><image href="assets/homepage-reference.png" width="1024" height="1536"/></svg></figure><div><h3>龍田慢行</h3><p>漫步在田野之間，感受純樸的在地生活。</p><span aria-hidden="true">→</span></div></a><button class="local-card" data-open="local-dialog"><figure><svg class="reference-photo" viewBox="688 1202 304 112" preserveAspectRatio="xMidYMid slice" role="img" aria-label="參考圖中的在地小店氛圍示意，非實際合作店家"><image href="assets/homepage-reference.png" width="1024" height="1536"/></svg></figure><div><h3>在地小店</h3><p>發掘鹿野的小店，品味在地風味。</p><span aria-hidden="true">→</span></div></button></div><p class="photo-disclosure">風景與小店圖片沿用參考圖作氛圍示意，非民宿實景或合作店家照片。</p></section>
-<section class="stay-notes" id="guide" aria-label="入住提醒"><button data-open="guide-dialog"><svg class="icon"><use href="#i-bottle"/></svg><p><strong>自備備品</strong><span>請自備個人備品，輕裝入住。</span></p></button><button data-open="guide-dialog"><svg class="icon"><use href="#i-quiet"/></svg><p><strong>安靜空間</strong><span>無電視與 KTV，享受純粹的休息。</span></p></button><button data-open="guide-dialog"><svg class="icon"><use href="#i-food"/></svg><p><strong>不供早餐</strong><span>歡迎探索鹿野的在地美食。</span></p></button><button data-open="travel-dialog"><svg class="icon"><use href="#i-car"/></svg><p><strong>行動需求</strong><span>入住前請先確認房型與動線。</span></p></button></section>
+<div id="home">
+<section class="hero exterior-home about-hero" id="story" aria-labelledby="hero-title">
+  <figure class="hero-image hero-exterior hero-carousel arrival-carousel" id="hero-carousel" role="region" aria-roledescription="輪播" aria-label="松風民宿外觀與龍田在地景點插畫">
+  <div class="hero-carousel-track"><img class="hero-slide is-active" src="assets/scenes/songfeng-house-and-fields.webp" alt="松風民宿外觀插畫，聯排屋後方是龍田的山景，前景是田野與樹葉" width="1448" height="1086" fetchpriority="high" decoding="async" data-caption="松風民宿外觀插畫" data-duration="8000" aria-hidden="false">
+    <img class="site-photo hero-landscape hero-slide" data-src="assets/landscapes/longtian-places/longtian-cycleway.webp" alt="林蔭下延伸的龍田自行車道插畫" width="800" height="800" loading="lazy" decoding="async" data-caption="鹿野龍田自行車道" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-watercolor/road.webp" alt="龍田林蔭路水粉示意" width="1200" height="1600" style="--hero-position:50% 66%" data-caption="龍田綠色隧道" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/tung-avenue.webp" alt="枝頭白色桐花與灑落的花瓣插畫" width="800" height="800" data-caption="龍田桐花大道" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/longtian-landing.webp" alt="遠山前的開闊草地插畫" width="800" height="800" style="--hero-position:50% 58%" data-caption="龍田大草坪" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/luye-shrine.webp" alt="木造鳥居與神社庭院插畫" width="800" height="800" style="--hero-position:50% 47%" data-caption="鹿野神社" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/kunci-temple.webp" alt="掛有紅燈籠的崑慈堂內景插畫" width="800" height="800" data-caption="龍田崑慈堂與慈濟樹" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/longtian-museum.webp" alt="木造門面與館內展示插畫" width="800" height="800" data-caption="龍田文物館" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/luye-district-office.webp" alt="歷史建築與門前石柱插畫" width="800" height="800" data-caption="鹿野區役場" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/chiu-house.webp" alt="龍田邱仁銘宅的瓦屋頂與木造外牆插畫" width="840" height="840" data-caption="龍田邱仁銘宅" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/tea-research-station.webp" alt="向遠山延伸的一排排茶樹插畫" width="800" height="800" style="--hero-position:50% 59%" data-caption="茶及飲料作物改良場東部分場" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/ado-bike.webp" alt="阿度的店前成排停放的自行車插畫" width="840" height="840" data-caption="阿度的店－鹿野龍田店" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/luye-cycling.webp" alt="鹿野漫遊企業社的租車棚與紅燈籠插畫" width="840" height="840" data-caption="鹿野漫遊企業社" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/arong-grocery.webp" alt="阿榮甘仔店的木質吧檯與陳列架插畫" width="840" height="840" data-caption="阿榮甘仔店／阿榮自然農園" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/beelou-tea.webp" alt="碧蘿園茗茶坊泡茶與品茶的插畫" width="840" height="840" data-caption="碧蘿園茗茶坊" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/butterfly-workshop.webp" alt="翠蝶園工坊陳列自然素材手作的室內插畫" width="840" height="840" data-caption="翠蝶園工坊" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/little-red-tea.webp" alt="有點紅茶館吧檯準備紅烏龍的插畫" width="840" height="840" data-caption="龍芳茶園／有點紅茶業" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/buoya-tea.webp" alt="博雅齋人文茶館的木質茶桌與展示架插畫" width="840" height="840" data-caption="博雅齋自然茶園／人文茶館" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/nabian-coffee.webp" alt="那邊咖啡的吧檯與品飲座位插畫" width="840" height="840" data-caption="那邊咖啡" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/guzaoren-kitchen.webp" alt="古早人ㄟ厝木質餐廳與圓桌插畫" width="840" height="840" data-caption="古早人ㄟ厝" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/jiali-private-kitchen.webp" alt="嘉禮私廚的餐桌擺設與開放式廚房插畫" width="840" height="840" data-caption="嘉禮私廚" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/linwang-tea.webp" alt="林旺製茶廠的木質茶桌與茶品陳列插畫" width="840" height="840" data-caption="林旺製茶廠" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/longtian-eatery.webp" alt="龍田小館的用餐空間與木椅插畫" width="840" height="840" data-caption="龍田小館" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/kinoshita-curry.webp" alt="木下木下熟成咖哩的咖哩餐點與店外景觀插畫" width="840" height="840" data-caption="木下木下熟成咖哩－鹿野店" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/longgao-trail.webp" alt="鹿野龍高步道景點插畫" width="840" height="840" data-caption="鹿野龍高步道" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/luye-highland.webp" alt="鹿野高台／高台草坪景點插畫" width="840" height="840" data-caption="鹿野高台／高台草坪" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/wuling-tunnel.webp" alt="武陵綠色隧道景點插畫" width="840" height="840" data-caption="武陵綠色隧道" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/xinyuanchang-museum.webp" alt="新元昌紅茶產業文化館景點插畫" width="840" height="840" data-caption="新元昌紅茶產業文化館" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/daughter-tea.webp" alt="女兒不懂茶景點插畫" width="840" height="840" data-caption="女兒不懂茶" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/tianlai-tea.webp" alt="天來茶園景點插畫" width="840" height="840" data-caption="天來茶園" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/lujia-farm.webp" alt="鹿嘉農莊景點插畫" width="840" height="840" data-caption="鹿嘉農莊" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/fu-flavour.webp" alt="正一茶園田媽媽傅姐風味餐景點插畫" width="840" height="840" data-caption="傅姐風味餐／正一茶園" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/chubby-rabbit.webp" alt="恰比兔子 Chubby Rabbit景點插畫" width="840" height="840" data-caption="恰比兔子 Chubby Rabbit" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/tauzing.webp" alt="前棟 Tauzing／脫線牧場景點插畫" width="840" height="840" data-caption="前棟 Tauzing／脫線牧場" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/chungengyuan.webp" alt="春耕源香草餐廳景點插畫" width="840" height="840" data-caption="春耕源香草餐廳" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/weiyuji.webp" alt="尾餘記景點插畫" width="840" height="840" data-caption="尾餘記" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/green-green-taste.webp" alt="青青嚐味（素）景點插畫" width="840" height="840" data-caption="青青嚐味" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/abus-bunun.webp" alt="阿布斯布農傳統服飾工作室景點插畫" width="840" height="840" data-caption="阿布斯布農傳統服飾工作室" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/dongbu-ranran.webp" alt="東布冉冉景點插畫" width="840" height="840" data-caption="東布冉冉" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/cailan-weaving.webp" alt="菜lan手作織坊景點插畫" width="840" height="840" data-caption="菜lan手作織坊" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/chiafang-farm.webp" alt="佳芳觀光茶園休閒農場景點插畫" width="840" height="840" data-caption="佳芳休閒農場／毓秀東芳莊園" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/lily-island-cafe.webp" alt="南島百合 Lily Of Island Cafe景點插畫" width="840" height="840" data-caption="南島百合 Lily Of Island Cafe" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/taoyuan-butterfly-valley.webp" alt="延平蝴蝶谷秘境景點插畫" width="840" height="840" data-caption="延平蝴蝶谷秘境／桃源村蝴蝶谷" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/taiping-launch-site.webp" alt="泰平山飛行傘飛行場／泰平山起飛場景點插畫" width="840" height="840" data-caption="泰平山起飛場（未開放）" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/hongye-wild-hot-spring.webp" alt="紅葉溫泉（野溪）景點插畫" width="840" height="840" data-caption="紅葉野溪溫泉（未開放）" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/yulong-spring-trail.webp" alt="玉龍泉生態步道景點插畫" width="840" height="840" data-caption="永安玉龍泉步道" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/mabei-water-park.webp" alt="鹿野圳馬背調整池親水公園景點插畫" width="840" height="840" data-caption="馬背調整池水利公園" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/zhongxing-outpost.webp" alt="中興崗哨景點插畫" width="840" height="840" data-caption="中興崗哨" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/ercengping-aqueduct.webp" alt="二層坪水橋景點插畫" width="840" height="840" data-caption="二層坪水橋" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/hongye-valley-park.webp" alt="紅葉谷綠能溫泉園區景點插畫" width="840" height="840" data-caption="紅葉谷綠能溫泉園區" aria-hidden="true">
+    <img class="site-photo hero-slide" data-src="assets/landscapes/longtian-places/chulu-ranch.webp" alt="初鹿牧場景點插畫" width="840" height="840" data-caption="初鹿牧場" aria-hidden="true">
+  </div>
+  <figcaption><span id="hero-photo-caption">松風民宿外觀插畫</span></figcaption>
+</figure>
+<div class="hero-copy"><p class="brand-eyebrow hero-eyebrow">ABOUT SONGFENG</p>
+<h1 id="hero-title">一個名字，<br>一段剛好吹來的風。</h1>
+<p class="about-hero-quote">「五月賣松風，人間恐無價。」這句詩，成了松風的名字。</p>
+<p class="about-hero-description">在鹿野，松風讓自然走進日常，也讓生活慢了下來。我們希望，這裡是一個讓你放慢腳步、感受自然與生活的地方。</p><div class="hero-actions"><a class="button cream" href="#rooms">查看房型與價格 <span aria-hidden="true">→</span></a><a class="story-link" href="longtian-day.html">看看龍田怎麼玩 <span aria-hidden="true">—</span></a></div><svg class="hero-wind" aria-hidden="true" viewBox="0 0 80 80"><use href="#brand-wind"/></svg><img class="pine-decoration" src="assets/pine.svg" alt="" aria-hidden="true"></div>
+</section>
+</div>
+<div class="home-paper-band">
+<div class="home-ridge" aria-hidden="true"><img src="assets/landscapes/longtian-watercolor/valley.webp" alt="" width="768" height="512"></div>
+</div>
+<section class="values" aria-label="松風的生活方式"><div><svg class="icon"><use href="#brand-wind"/></svg><p><strong>安靜住宿</strong><span>遠離喧囂，享受純粹的休息時光。</span></p></div><div><svg class="icon"><use href="#brand-tunnel"/></svg><p><strong>走進龍田生活</strong><span>田野、山景、在地人文，慢下來體驗。</span></p></div><div><svg class="icon"><use href="#brand-leaf"/></svg><p><strong>木質自然空間</strong><span>簡單舒適，與自然相處的住宿空間。</span></p></div></section>
+<section id="rooms" class="rooms section scene-backdrop scene-rooms" aria-labelledby="rooms-title"><div class="center-heading"><p class="brand-eyebrow">ROOMS & REST</p><h2 id="rooms-title">住下來，<span class="mobile-phrase">讓日子有空白。</span></h2><span class="heading-rule"></span><p>目前開放預訂的客房位於二樓與三樓，共三間。</p></div><div class="room-stay-times" aria-label="入住與退房時間"><p><span>入住時間</span><strong><time datetime="15:00">15:00</time>–<time datetime="18:00">18:00</time></strong></p><p><span>退房時間</span><strong><time datetime="08:00">08:00</time>–<time datetime="11:00">11:00</time></strong></p></div><div class="room-floor-entry"><a href="#floor-guide">查看樓層導覽 <span aria-hidden="true">↓</span></a></div><div class="room-grid">
+<article class="room-card" data-room-type="double-private"><button class="room-cover" type="button" data-gallery="double-private" aria-label="查看二樓雙人房・私人衛浴照片與介紹" aria-haspopup="dialog" aria-controls="room-gallery"><img src="assets/rooms/2f-double-private-bed-front.webp" alt="私人衛浴雙人房的木質床頭與雙人床" width="1448" height="1086" loading="lazy"></button><div class="room-info"><div class="room-copy"><p class="room-floor-label">2F · 二樓</p><h3>雙人房<span class="room-bathroom">－附私人衛浴</span></h3><p class="room-bed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V7m18 13V7M3 16h18M3 11h18v5H3Zm2-7h6v7H5Zm8 0h6v7h-6Z"/></svg>1 張雙人床</p><p>適合情侶或好友，享受安靜自在的兩人時光。</p></div></div><div class="room-card-footer"><div class="room-card-rates"><span class="room-rate-caption">每晚房價</span><span class="price">NT$2,000<small>／間／晚</small></span></div><p class="room-card-note">房內附私人衛浴，保有獨立的衛浴空間。</p><div class="room-card-actions"><button class="room-view-link room-card-view" type="button" data-gallery="double-private" aria-label="查看二樓雙人房・私人衛浴照片與介紹" aria-haspopup="dialog" aria-controls="room-gallery">查看房型</button><button class="room-card-inquiry" type="button" data-open="inquiry-dialog" data-room="雙人房－附私人衛浴" aria-label="詢問二樓雙人房・私人衛浴空房" aria-haspopup="dialog" aria-controls="inquiry-dialog">詢問空房 <span aria-hidden="true">→</span></button></div></div></article>
+<article class="room-card" data-room-type="bunk-shared"><button class="room-cover" type="button" data-gallery="bunk-shared" aria-label="查看二樓四人上下舖房照片與介紹" aria-haspopup="dialog" aria-controls="room-gallery"><img src="assets/rooms/2f-bunk-room.webp" alt="四人房內的兩組白色小屋造型上下舖" width="1448" height="1086" loading="lazy"></button><div class="room-info"><div class="room-copy"><p class="room-floor-label">2F · 二樓</p><h3>四人房<span class="room-bathroom">－附共用衛浴</span></h3><p class="room-bed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V7m18 13V7M3 16h18M3 11h18v5H3Zm2-7h6v7H5Zm8 0h6v7h-6Z"/></svg>2 組上下舖・4 個床位</p><p>上下舖床位，讓簡單的旅行有一處歇息。共用衛浴位於房門外。</p></div></div><div class="room-card-footer"><div class="room-card-rates"><span class="room-rate-caption">每晚房價</span><span class="price">NT$2,800<small>／間／晚</small></span></div><p class="room-card-note">四人房以整間為單位預訂。</p><div class="room-card-actions"><button class="room-view-link room-card-view" type="button" data-gallery="bunk-shared" aria-label="查看二樓四人上下舖房照片與介紹" aria-haspopup="dialog" aria-controls="room-gallery">查看房型</button><button class="room-card-inquiry" type="button" data-open="inquiry-dialog" data-room="四人房－附共用衛浴" aria-label="詢問二樓四人上下舖房空房" aria-haspopup="dialog" aria-controls="inquiry-dialog">詢問空房 <span aria-hidden="true">→</span></button></div></div></article>
+<article class="room-card" data-room-type="double-shared"><button class="room-cover" type="button" data-gallery="double-shared" aria-label="查看三樓雙人房・共用衛浴照片與介紹" aria-haspopup="dialog" aria-controls="room-gallery"><img src="assets/rooms/3f-double-balcony.webp" alt="共用衛浴雙人房內的雙人床與落地窗" width="1448" height="1086" loading="lazy"></button><div class="room-info"><div class="room-copy"><p class="room-floor-label">3F · 三樓</p><h3>雙人房<span class="room-bathroom">－附共用衛浴</span></h3><p class="room-bed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V7m18 13V7M3 16h18M3 11h18v5H3Zm2-7h6v7H5Zm8 0h6v7h-6Z"/></svg>1 張雙人床</p><p>附陽台的雙人空間，共用衛浴位於房門外。</p></div></div><div class="room-card-footer"><div class="room-card-rates"><span class="room-rate-caption">每晚房價</span><span class="price">NT$2,000<small>／間／晚</small></span></div><p class="room-card-note">三樓雙人房附陽台，使用房門外的共用衛浴。</p><div class="room-card-actions"><button class="room-view-link room-card-view" type="button" data-gallery="double-shared" aria-label="查看三樓雙人房・共用衛浴照片與介紹" aria-haspopup="dialog" aria-controls="room-gallery">查看房型</button><button class="room-card-inquiry" type="button" data-open="inquiry-dialog" data-room="雙人房－附共用衛浴" aria-label="詢問三樓雙人房・共用衛浴空房" aria-haspopup="dialog" aria-controls="inquiry-dialog">詢問空房 <span aria-hidden="true">→</span></button></div></div></article>
+</div>
+<div id="room-cabinet-home" hidden>
+  <section class="amenity-cabinet" id="amenity-cabinet" aria-labelledby="amenity-cabinet-title">
+  <div class="cabinet-copy">
+    <h3 id="amenity-cabinet-title" tabindex="-1">松風備品櫃</h3>
+    <p>客房不附牙刷與牙膏，如有需要可於備品櫃選購。</p>
+    <p class="cabinet-instruction">選擇品項，看看抽屜裡的備品。品項與價格以現場標示為準。</p>
+    <div class="cabinet-controls" role="group" aria-label="查看備品櫃抽屜">
+      <button type="button" data-drawer="cotton-swabs" aria-pressed="false">棉花棒</button><button type="button" data-drawer="razor" aria-pressed="false">刮鬍刀</button><button type="button" data-drawer="toothpaste" aria-pressed="false">牙膏</button><button type="button" data-drawer="towel" aria-pressed="false">原紗毛巾</button><button type="button" data-drawer="bamboo-toothbrush" aria-pressed="false">竹牙刷</button><button type="button" data-drawer="muji-towel" aria-pressed="false">無印毛巾</button>
+      <button type="button" data-drawer="closed" aria-pressed="true">全關</button>
+    </div>
+  </div>
+  <figure>
+    <div class="cabinet-photo">
+      <img id="cabinet-image" src="assets/amenity-cabinet/closed.webp" alt="松風備品櫃，六個抽屜皆關閉" width="1080" height="720" loading="lazy">
+      <button type="button" class="cabinet-hotspot" data-drawer="cotton-swabs" aria-label="查看棉花棒抽屜" aria-pressed="false"></button><button type="button" class="cabinet-hotspot" data-drawer="razor" aria-label="查看刮鬍刀抽屜" aria-pressed="false"></button><button type="button" class="cabinet-hotspot" data-drawer="toothpaste" aria-label="查看牙膏抽屜" aria-pressed="false"></button><button type="button" class="cabinet-hotspot" data-drawer="towel" aria-label="查看原紗毛巾抽屜" aria-pressed="false"></button><button type="button" class="cabinet-hotspot" data-drawer="bamboo-toothbrush" aria-label="查看竹牙刷抽屜" aria-pressed="false"></button><button type="button" class="cabinet-hotspot" data-drawer="muji-towel" aria-label="查看無印毛巾抽屜" aria-pressed="false"></button>
+    </div>
+    <figcaption id="cabinet-status" role="status">備品櫃全覽</figcaption>
+  </figure>
+</section>
+</div>
+</section>
+<section class="floor-guide section scene-backdrop scene-floors" id="floor-guide" aria-labelledby="floor-guide-title">
+  <div class="center-heading"><p class="brand-eyebrow">SPACE & FLOORS</p><h2 id="floor-guide-title">松風樓層導覽</h2><span class="heading-rule"></span><p>點選樓層，查看一樓公共空間與二、三樓客房配置。</p></div>
+  <div class="floor-guide-layout">
+    <figure class="floor-drawing">
+      <svg viewBox="0 0 620 620" xmlns="http://www.w3.org/2000/svg" role="group" aria-labelledby="floor-drawing-title" aria-describedby="floor-drawing-description"><title id="floor-drawing-title">松風一樓公共空間及二、三樓客房的樓層示意</title><desc id="floor-drawing-description">一樓是公共空間，供閱讀、品茶與休憩。目前開放預訂的客房位於二樓與三樓，共三間。二樓有一間附私人衛浴的雙人房和一間附共用衛浴的四人房。三樓有一間附共用衛浴的雙人房，另有陽台。共用衛浴位於房門外。</desc><g class="building-base"><path d="m74 470 246 142 252-145-246-142Z"/><path d="m107 467 213 123 221-127"/></g><g class="building-floor" data-floor-shape="1" role="button" tabindex="0" aria-label="查看 1F 公共空間" aria-expanded="false" aria-controls="floor-info-1"><rect class="floor-label-hit" x="556" y="408" width="63" height="56" rx="8"/><path class="floor-face" d="M130 360 320 470v85L130 445Z"/><path class="floor-side" d="M320 470 520 355v85L320 555Z"/><path class="building-window" d="M150 385l60 35v46l-60-35Zm80 48 70 40v46l-70-40Zm110 39 65-37v48l-65 37Zm85-47 75-43v48l-75 43Z"/><path class="floor-slab" d="M118 438 320 555 532 433v12L320 567 118 450Z"/><path class="floor-connector" d="M470 436h93"/><circle class="floor-dot" cx="470" cy="436" r="5"/><text x="575" y="444">1F</text></g><g class="building-floor is-active" data-floor-shape="2" role="button" tabindex="0" aria-label="查看2F 樓層介紹" aria-expanded="true" aria-controls="floor-info-2"><rect class="floor-label-hit" x="556" y="308" width="63" height="56" rx="8"/><path class="floor-face" d="M130 260 320 370v85L130 345Z"/><path class="floor-side" d="M320 370 520 255v85L320 455Z"/><path class="building-window" d="M150 285l60 35v46l-60-35Zm80 48 70 40v46l-70-40Zm110 39 65-37v48l-65 37Zm85-47 75-43v48l-75 43Z"/><path class="floor-slab" d="M118 338 320 455 532 333v12L320 467 118 350Z"/><path class="floor-connector" d="M470 336h93"/><circle class="floor-dot" cx="470" cy="336" r="5"/><text x="575" y="344">2F</text></g><g class="building-floor" data-floor-shape="3" role="button" tabindex="0" aria-label="查看3F 樓層介紹" aria-expanded="false" aria-controls="floor-info-3"><rect class="floor-label-hit" x="556" y="208" width="63" height="56" rx="8"/><path class="floor-face" d="M130 160 330 45 520 155 320 270Z"/><path class="roof-inset" d="M145 160 330 54 504 155 320 261Z"/><path class="floor-face" d="M130 160 320 270v85L130 245Z"/><path class="floor-side" d="M320 270 520 155v85L320 355Z"/><path class="building-window" d="M150 185l60 35v46l-60-35Zm80 48 70 40v46l-70-40Zm110 39 65-37v48l-65 37Zm85-47 75-43v48l-75 43Z"/><path class="floor-slab" d="M118 238 320 355 532 233v12L320 367 118 250Z"/><path class="balcony-railing" d="M320 350 532 228v-24L320 326Zm28-16v-23m30 6v-23m30 6v-23m30 6v-23m30 6v-23m30 6v-23"/><path class="floor-connector" d="M470 236h93"/><circle class="floor-dot" cx="470" cy="236" r="5"/><text x="575" y="244">3F</text></g><path class="entrance-step" d="m195 493 61 35-21 12-61-35Zm-21 12 61 35v10l-61-35Z"/></svg>
+      <figcaption>點選圖中的 1F、2F 或 3F，查看各樓層介紹。樓層配置為示意，非建築比例圖。</figcaption>
+    </figure>
+    <div class="floor-list" aria-label="各樓層空間介紹">
+      <details class="floor-item" id="floor-info-3" data-floor="3"><summary><span class="floor-number">3F</span><span class="floor-label">雙人房與共用衛浴<span class="floor-status current">1 間雙人房</span></span></summary><div class="floor-description"><p>三樓有一間雙人房，另有陽台。共用衛浴位於房門外。</p><div class="floor-room-links"><button type="button" data-gallery="double-shared" aria-haspopup="dialog" aria-controls="room-gallery">查看雙人房・共用衛浴 <span aria-hidden="true">→</span></button></div></div></details>
+      <details class="floor-item" id="floor-info-2" data-floor="2" open><summary><span class="floor-number">2F</span><span class="floor-label">雙人房與上下舖房<span class="floor-status current">2 間客房</span></span></summary><div class="floor-description"><p>二樓有一間附私人衛浴的雙人房，以及一間四人上下舖房。四人房的共用衛浴位於房門外。四人房以整間為單位預訂。</p><div class="floor-room-links"><button type="button" data-gallery="bunk-shared" aria-haspopup="dialog" aria-controls="room-gallery">查看四人上下舖房・共用衛浴 <span aria-hidden="true">→</span></button><button type="button" data-gallery="double-private" aria-haspopup="dialog" aria-controls="room-gallery">查看雙人房・私人衛浴 <span aria-hidden="true">→</span></button></div></div></details>
+      <details class="floor-item" id="floor-info-1" data-floor="1"><summary><span class="floor-number">1F</span><span class="floor-label">公共空間</span></summary><div class="floor-description"><p>以閱讀、品茶、休憩為主。</p><p>未來會增加植物及種植元素。</p></div></details>
+      <p class="floor-access-note">目前開放預訂的房間位於二樓與三樓。如有同行長輩或行動需求，請於訂房前確認合適的房型與動線。</p>
+    </div>
+  </div>
+</section>
+
+<section id="luye" class="local section journal-local scene-backdrop scene-local" aria-labelledby="luye-title">
+<div class="journal-heading"><p class="brand-eyebrow">LONGTIAN · LUYE</p><h2 id="luye-title">走出房門，遇見鹿野的日常。</h2><p>從龍田村出發，留一段時間給樹蔭、田野和街角小店。</p></div>
+<article id="longtian-home" class="journal-spread longtian-home" aria-labelledby="longtian-home-title">
+  <figure class="longtian-home-map">
+    <img src="longtian-home-map-full-green.svg" alt="完整呈現台灣南北輪廓與縣市界線的淡綠手繪地圖，加深台東並標出鹿野龍田的位置" width="560" height="445" loading="lazy" decoding="async">
+    <figcaption><a href="https://data.gov.tw/dataset/7442" target="_blank" rel="noopener noreferrer">底圖：內政部國土測繪中心</a></figcaption>
+  </figure>
+  <div class="journal-spread-copy longtian-home-copy">
+    <p class="brand-eyebrow">自由走走</p>
+    <h3 id="longtian-home-title">龍田慢行</h3>
+    <p>從林蔭、村落老屋到茶館和在地小店，挑幾站按自己的步調走。</p>
+    <a class="button wood" href="longtian-day.html">探索龍田慢行 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+</section>
+
+<section class="section journal-plans-section" id="experiences" aria-labelledby="experiences-title">
+  <div class="journal-plans journal-illustrated-plans">
+    <h2 id="experiences-title">把時間留給在地體驗</h2>
+    <div class="home-itinerary-intro">
+      <h3>松風慢遊路線</h3>
+      <p>依停留天數挑一條自助路線，查看參考時間和每一站。</p>
+    </div>
+    <div class="trip-illustration-grid slow-route-cards">
+        <a class="trip-illustration-card" href="longtian-one-day.html">
+          <img src="assets/landscapes/longtian-watercolor/valley.webp" alt="" width="768" height="512" loading="lazy" decoding="async">
+          <div class="trip-illustration-copy">
+            <span class="trip-illustration-status">一日遊</span>
+            <strong>龍田慢走・鹿野高台野餐</strong>
+            <span class="trip-illustration-link">查看路線 <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="trip-illustration-card" href="slow-stay.html">
+          <img src="assets/experiences/slow-stay-gouache.webp" alt="" width="960" height="640" loading="lazy" decoding="async">
+          <div class="trip-illustration-copy">
+            <span class="trip-illustration-status">二日遊・兩天一夜</span>
+            <strong>住一晚的兩日漫遊</strong>
+            <span class="trip-illustration-link">查看路線 <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="trip-illustration-card" href="longtian-three-day.html">
+          <img src="assets/landscapes/longtian-watercolor/road.webp" alt="" width="1200" height="1600" loading="lazy" decoding="async">
+          <div class="trip-illustration-copy">
+            <span class="trip-illustration-status">三日遊・三天兩夜</span>
+            <strong>書茶、村落與高台</strong>
+            <span class="trip-illustration-link">查看路線 <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+      </div>
+    <figure class="workshop-banner" id="workshop-banner">
+      <a class="workshop-banner-link" href="longtian-activities.html#local-courses" aria-label="查看工作坊資訊">
+        <img src="songfeng-workshop-banner.png" alt="松・工作坊，花藝與鳳梨手作插畫" width="2172" height="724" loading="lazy" decoding="async">
+        <span class="button cream workshop-banner-cta">查看工作坊 <span aria-hidden="true">→</span></span>
+      </a>
+    </figure>
+  </div>
+</section>
+
+
+
+<section class="guest-faq section scene-backdrop scene-arrival" id="guest-faq" aria-labelledby="guest-faq-title"><div class="center-heading"><p class="brand-eyebrow">BEFORE YOUR STAY</p><h2 id="guest-faq-title" tabindex="-1">住宿資訊</h2><span class="heading-rule"></span><p>把住宿的小事先確認好，來到鹿野，就能按自己的步調慢慢旅行。</p></div><div id="guide" class="journal-practical journal-practical-links"><button type="button" data-open="guide-dialog" aria-haspopup="dialog"><strong>住宿須知</strong><span>入住時間、客房備品與住宿規定</span></button><button type="button" data-open="travel-dialog" aria-haspopup="dialog"><strong>交通資訊</strong><span>民宿地址、停車與抵達方式</span></button><a href="guest-faq.html"><strong>常見提問</strong><span>停車、早餐與其他住宿問題</span></a></div>
+</section>
+
 </main>
-<footer><a class="brand" href="#home"><img src="assets/pine.svg" alt="" width="50" height="43"><span>松風<small>民宿</small></span></a><nav aria-label="頁尾導覽"><a href="#story">關於松風</a><a href="#rooms">房型介紹</a><a href="#luye">周邊生活</a><button data-open="guide-dialog">住宿須知</button><button data-open="travel-dialog">交通資訊</button></nav><button class="button wood" data-open="inquiry-dialog">詢問空房 <span aria-hidden="true">→</span></button></footer>
-<dialog id="inquiry-dialog" aria-labelledby="inquiry-title"><button class="dialog-close" data-close aria-label="關閉住宿詢問">×</button><p class="dialog-kicker">松風民宿 · 住宿詢問</p><h2 id="inquiry-title">把旅行的日子，先記下。</h2><p class="dialog-intro">填寫日期與人數，產生可複製的詢問文字。<br>正式聯絡管道待補，本頁尚不會送出訂房。</p><form id="inquiry-form"><div class="form-grid"><label>入住日期<input type="date" id="checkin" name="checkin" required></label><label>退房日期<input type="date" id="checkout" name="checkout" required></label><label>入住人數<select id="guests" name="guests"><option value="1">1 位</option><option value="2" selected>2 位</option><option value="3">3 位</option><option value="4">4 位</option><option value="5">5 位</option><option value="6">6 位</option><option value="7">7 位</option><option value="8">8 位</option><option value="9">9 位</option><option value="10">10 位</option><option value="11">11 位</option><option value="12">12 位</option></select></label><label>房型<select id="room" name="room"><option>雙人房</option><option>單人床位</option><option>多間房／團體住宿</option></select></label></div><label class="notes-label">其他需求 <span>選填</span><textarea id="notes" name="notes" rows="2" maxlength="500" placeholder="例如：加床、同行長輩或行動需求"></textarea></label><button type="submit" class="button dark">產生詢問文字 <span aria-hidden="true">→</span></button><p id="form-error" role="alert"></p><div id="inquiry-result" hidden><label for="message">住宿詢問文字</label><textarea id="message" readonly rows="6"></textarea><button type="button" id="copy-message" class="button wood">複製詢問文字</button><p id="copy-status" role="status" aria-live="polite"></p></div></form></dialog>
-<dialog id="guide-dialog" aria-labelledby="guide-title"><button class="dialog-close" data-close aria-label="關閉住宿須知">×</button><p class="dialog-kicker">出發之前</p><h2 id="guide-title">松風的住宿須知</h2><div class="faq-list"><details open><summary>有哪些房型？</summary><p>全館三間雙人房與一間四人上下舖房。雙人房 NT$2,000／晚；單人床位 NT$700／床。部分雙人房可提供加床，請先詢問。</p></details><details><summary>住宿有提供早餐或烹飪設施嗎？</summary><p>不提供早餐與烹飪設施，室內禁止烹飪。</p></details><details><summary>可以帶寵物入住嗎？</summary><p>目前不接受寵物入住。</p></details><details><summary>有電視或 KTV 嗎？</summary><p>不提供電視或 KTV，鼓勵住客放下螢幕，走近自然。</p></details><details><summary>需要自備哪些備品？</summary><p>請自備個人備品，準備項目請在入住前與民宿確認。</p></details><details><summary>書店與手作體驗開放了嗎？</summary><p>書店、咖啡茶飲、手作及多日體驗仍在規劃中，尚未開放預約。</p></details></div></dialog>
-<dialog id="travel-dialog" aria-labelledby="travel-title"><button class="dialog-close" data-close aria-label="關閉交通資訊">×</button><p class="dialog-kicker">前往松風</p><h2 id="travel-title">台東鹿野・龍田村</h2><p class="dialog-intro">松風民宿位於龍田村，鄰近鹿野高台。<br>精確地址、停車及接駁資訊，請於出發前向民宿確認。</p><a class="button dark" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%9D%B1%E9%B9%BF%E9%87%8E%E9%BE%8D%E7%94%B0%E6%9D%91" target="_blank" rel="noopener noreferrer">查看龍田村地圖 <span aria-hidden="true">↗</span></a><div class="access-note"><h3>同行長輩或有行動需求？</h3><p>一樓浴室門有加寬設計，客房區位於二樓，四人房採上下舖。請先確認動線、合適房型與可提供的協助。</p></div></dialog>
-<dialog id="local-dialog" aria-labelledby="local-title"><button class="dialog-close" data-close aria-label="關閉在地小店介紹">×</button><p class="dialog-kicker">周邊生活</p><h2 id="local-title">從一間小店，認識鹿野。</h2><p class="dialog-intro">阿龍柑仔店的自然農法產品、阿杜的店自行車導覽，是認識地方生活的探索線索。服務與營業情況，請向各店家確認。</p><p>松風也期待串連二手書、在地小農與手作老師，讓住宿與地方生活有更多連結；相關空間與體驗仍在規劃中。</p><a class="button dark" href="https://www.google.com/maps/search/?api=1&query=%E9%B9%BF%E9%87%8E%E9%BE%8D%E7%94%B0%E6%9D%91%E5%B0%8F%E5%BA%97" target="_blank" rel="noopener noreferrer">探索龍田周邊 <span aria-hidden="true">↗</span></a></dialog>
+<footer class="scene-footer"><a class="brand" href="#home"><span class="logo-mark" aria-hidden="true"><img src="assets/songfeng-logo-transparent.png" alt="" width="1342" height="1172"></span><span class="brand-name"><img src="assets/songfeng-wordmark.png" alt="松風民宿" width="2095" height="750"></span></a><nav aria-label="頁尾導覽"><a href="#story">關於松風</a><a href="#rooms">房型與價格</a><a href="#luye">龍田慢行</a><a href="guest-faq.html">常見提問</a><button data-open="guide-dialog">住宿須知</button><button data-open="travel-dialog">交通資訊</button><button data-open="contact-dialog" aria-haspopup="dialog" aria-controls="contact-dialog">聯絡我們</button></nav><button class="button wood" data-open="inquiry-dialog">詢問空房 <span aria-hidden="true">→</span></button><div class="brand-motifs" aria-hidden="true"><svg viewBox="0 0 80 80"><use href="#brand-tunnel"/></svg><svg viewBox="0 0 80 80"><use href="#brand-leaf"/></svg><svg viewBox="0 0 80 80"><use href="#brand-balloon"/></svg><svg viewBox="0 0 80 80"><use href="#brand-wind"/></svg><svg viewBox="0 0 80 80"><use href="#brand-pineapple"/></svg><span>NATURE<br>LIFESTYLE<br>LONGTIAN</span></div><div class="footer-details"><div class="footer-location"><p class="registration">#台東縣合法民宿2160號</p><address><a href="https://www.google.com/maps/search/?api=1&query=955%E8%87%BA%E6%9D%B1%E7%B8%A3%E9%B9%BF%E9%87%8E%E9%84%89%E9%BE%8D%E7%94%B0%E6%9D%91%E9%BE%8D%E9%A6%AC%E8%B7%AF95%E5%B7%B717%E8%99%9F" target="_blank" rel="noopener noreferrer">955臺東縣鹿野鄉龍田村龍馬路95巷17號</a></address></div><div class="footer-contact"><div class="footer-contact-links"><a href="https://www.facebook.com/p/%E6%9D%BE%E9%A2%A8-61572934135345/" target="_blank" rel="noopener noreferrer">Facebook 粉絲專頁 ↗</a><a href="tel:+886987425930">0987 425 930</a><button type="button" data-open="contact-dialog">聯絡我們</button></div><div class="line-contact"><span>LINE ID：<strong>nona7688</strong></span><a class="open-line" href="https://line.me/ti/p/~nona7688" target="_blank" rel="noopener noreferrer" aria-label="前往 LINE 加入 nona7688 為好友">前往 LINE 加入好友 <span aria-hidden="true">↗</span></a></div></div></div></footer>
+<dialog id="inquiry-dialog" aria-labelledby="inquiry-title"><button class="dialog-close" data-close aria-label="關閉住宿詢問">×</button><p class="dialog-kicker">松風民宿 · 住宿詢問</p><h2 id="inquiry-title">把旅行的日子，先記下。</h2><p class="dialog-intro">選擇房型並填寫日期與入住人數，即可產生可複製的詢問文字。<br>複製後可透過 LINE（ID：nona7688）或 Facebook 與我們聯絡，確認空房及訂房事宜。</p><form id="inquiry-form"><div class="form-grid"><label id="room-field">房型<select id="room" name="room"><option selected>雙人房－附私人衛浴</option><option>四人房－附共用衛浴</option><option>雙人房－附共用衛浴</option></select></label><label>入住日期<input type="date" id="checkin" name="checkin" required></label><label>退房日期<input type="date" id="checkout" name="checkout" required></label><label id="guests-field">入住人數<select id="guests" name="guests"><option value="1">1 位</option><option value="2" selected>2 位</option><option value="3">3 位</option><option value="4">4 位</option><option value="5">5 位</option><option value="6">6 位</option><option value="7">7 位</option><option value="8">8 位</option><option value="9">9 位</option><option value="10">10 位</option><option value="11">11 位</option><option value="12">12 位</option></select></label></div>
+<div class="inquiry-choice">
+  <label class="inquiry-choice-toggle" for="workshop-interest">
+    <input id="workshop-interest" name="workshop-interest" type="checkbox" data-inquiry-disclosure aria-controls="inquiry-workshop-options">
+    <span>我想一併詢問松・工作坊 <small>選填</small></span>
+  </label>
+  <fieldset id="inquiry-workshop-options" class="inquiry-choice-options" hidden disabled>
+    <legend>感興趣的體驗（可複選）</legend>
+    <label><input type="checkbox" name="workshop-experience" value="鳳梨酵素製作"> 鳳梨酵素製作</label>
+    <label><input type="checkbox" name="workshop-experience" value="筋絡理療體驗・試辦"> 筋絡理療體驗・試辦</label>
+    <label><input type="checkbox" name="workshop-experience" value="乾燥花與回收植物體驗"> 乾燥花與回收植物體驗</label>
+    <a href="longtian-activities.html#workshop-posters-title" target="_blank" rel="noopener" aria-label="查看工作坊介紹（另開分頁）">查看工作坊介紹 <span aria-hidden="true">↗</span></a>
+  </fieldset>
+</div>
+<div class="inquiry-choice">
+  <label class="inquiry-choice-toggle" for="xinyuan-interest">
+    <input id="xinyuan-interest" name="xinyuan-interest" type="checkbox" data-inquiry-disclosure aria-controls="inquiry-xinyuan-options">
+    <span>我想一併詢問忻願商品 <small>選填</small></span>
+  </label>
+  <fieldset id="inquiry-xinyuan-options" class="inquiry-choice-options" hidden disabled>
+    <legend>感興趣的商品（可複選）</legend>
+    <div class="inquiry-product-categories">
+      <div class="inquiry-product-category" role="group" aria-labelledby="inquiry-products-foods">
+        <p id="inquiry-products-foods">食品</p>
+        <label><input type="checkbox" name="xinyuan-product" value="純手作巧克力"> 純手作巧克力</label>
+        <label><input type="checkbox" name="xinyuan-product" value="時光桑椹發酵果粒"> 時光桑椹發酵果粒</label>
+        <label><input type="checkbox" name="xinyuan-product" value="桑椹果醬"> 桑椹果醬</label>
+        <label><input type="checkbox" name="xinyuan-product" value="桑椹汁"> 桑椹汁</label>
+      </div>
+      <div class="inquiry-product-category" role="group" aria-labelledby="inquiry-products-aroma">
+        <p id="inquiry-products-aroma">香氣</p>
+        <label><input type="checkbox" name="xinyuan-product" value="澳洲茶樹精油"> 澳洲茶樹精油</label>
+        <label><input type="checkbox" name="xinyuan-product" value="左手香・茶樹純露噴霧組"> 左手香・茶樹純露噴霧組</label>
+      </div>
+      <div class="inquiry-product-category" role="group" aria-labelledby="inquiry-products-apparel">
+        <p id="inquiry-products-apparel">服飾與配件</p>
+        <label><input type="checkbox" name="xinyuan-product" value="柔霧粉自在棉質長褲"> 柔霧粉自在棉質長褲</label>
+        <label><input type="checkbox" name="xinyuan-product" value="藍素自在棉質短褲"> 藍素自在棉質短褲</label>
+        <label><input type="checkbox" name="xinyuan-product" value="花卉木框手袋"> 花卉木框手袋</label>
+        <label><input type="checkbox" name="xinyuan-product" value="山色織帶收納小包"> 山色織帶收納小包</label>
+        <label><input type="checkbox" name="xinyuan-product" value="三色圍脖"> 三色圍脖</label>
+      </div>
+    </div>
+    <label class="inquiry-product-note">數量或款式（選填）
+      <input id="xinyuan-products" name="xinyuan-products" type="text" maxlength="200" placeholder="例如 桑椹果醬 1 瓶">
+    </label>
+    <a href="xinyuan.html#xinyuan-foods-title" target="_blank" rel="noopener" aria-label="查看忻願商品（另開分頁）">查看忻願商品 <span aria-hidden="true">↗</span></a>
+  </fieldset>
+</div>
+<label class="notes-label">其他需求 <span>選填</span><textarea id="notes" name="notes" rows="2" maxlength="500" placeholder="例如：加床、同行長輩或行動需求"></textarea></label>
+<div class="inquiry-actions">
+  <button type="submit" class="button dark">產生詢問文字 <span aria-hidden="true">→</span></button>
+  <a class="button open-line" href="https://line.me/ti/p/~nona7688" target="_blank" rel="noopener noreferrer" aria-label="前往 LINE 加入 nona7688 為好友">前往 LINE 加入好友 <span aria-hidden="true">↗</span></a>
+</div><p id="form-error" role="alert"></p><div id="inquiry-result" hidden><label for="message">住宿詢問文字</label><textarea id="message" readonly rows="6"></textarea><div class="inquiry-actions inquiry-result-actions">
+  <button type="button" id="copy-message" class="button wood">複製詢問文字</button>
+  <a class="button open-line" href="https://line.me/ti/p/~nona7688" target="_blank" rel="noopener noreferrer" aria-label="前往 LINE 加入 nona7688 為好友">前往 LINE 加入好友 <span aria-hidden="true">↗</span></a>
+</div><p id="copy-status" role="status" aria-live="polite"></p></div></form><div class="inquiry-contact"><a href="https://www.facebook.com/p/%E6%9D%BE%E9%A2%A8-61572934135345/" target="_blank" rel="noopener noreferrer">前往 Facebook 聯絡 ↗</a><a href="tel:+886987425930">電話：0987 425 930</a><div class="line-contact"><span>LINE ID：<strong>nona7688</strong></span></div></div></dialog>
+<dialog id="guide-dialog" aria-labelledby="guide-title"><button class="dialog-close" data-close aria-label="關閉住宿須知">×</button><p class="dialog-kicker">出發之前</p><h2 id="guide-title">松風的住宿須知</h2><div class="faq-list"><details><summary>入住及退房時間是幾點？</summary><p>入住時間：下午 3:00 至下午 6:00（15:00–18:00）。<br>退房時間：上午 8:00 至上午 11:00（08:00–11:00）。</p><p>小幫手的服務時間至晚上六點。超過六點抵達需自行入住；如需協助，仍可撥打 <a href="tel:+886987425930">0987-425-930</a>。</p></details><details><summary>晚上有門禁嗎？</summary><p>沒有門禁，記得大門密碼即可自由進出。</p></details><details open><summary>有哪些房型？</summary><p>目前開放預訂的客房位於二樓與三樓，共三間。二樓有一間附私人衛浴的雙人房和一間附共用衛浴的四人房。三樓有一間附共用衛浴的雙人房，另有陽台。共用衛浴位於房門外。兩間雙人房每間每晚 NT$2,000。二樓四人房整間每晚 NT$2,800。部分雙人房可提供加床，請先詢問。</p></details><details><summary>客房位於哪些樓層？有行動需求怎麼安排？</summary><p>目前開放預訂的房間位於二樓與三樓。如有同行長輩、輪椅使用或其他行動需求，請於預訂前與松風確認樓層動線及合適房型。</p></details><details><summary>住宿有提供早餐或烹飪設施嗎？</summary><p>不提供早餐與烹飪設施，室內禁止烹飪。</p></details><details><summary>可以帶寵物入住嗎？</summary><p>目前不接受寵物入住。</p></details><details><summary>有電視或 KTV 嗎？</summary><p>不提供電視或 KTV，鼓勵住客放下螢幕，走近自然。</p></details><details><summary>需要自備哪些備品？</summary><p>客房提供廁所衛生紙、吹風機、室內拖鞋、寢具與盥洗用品，包含洗髮精及沐浴露。客房不附牙刷與牙膏，如有需要可於<a class="cabinet-link" href="#amenity-cabinet">備品櫃</a>選購。不提供免費瓶裝水，一樓設有飲水機，可自行取用。其他個人用品請依需求自行攜帶。</p></details><details><summary>書店與手作體驗開放了嗎？</summary><p>書店、咖啡茶飲、手作及多日體驗仍在規劃中，尚未開放預約。</p></details></div><p><a class="journal-faq-jump" href="guest-faq.html">查看旅客常見提問 →</a></p></dialog>
+<dialog id="travel-dialog" aria-labelledby="travel-title">
+  <button class="dialog-close" data-close aria-label="關閉交通資訊">×</button>
+  <p class="dialog-kicker">交通資訊</p>
+  <h2 id="travel-title">如何抵達松風</h2>
+  <p class="dialog-intro">松風民宿｜臺東縣鹿野鄉龍田村龍馬路95巷17號</p>
+  <a class="button dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E8%87%BA%E6%9D%B1%E7%B8%A3%E9%B9%BF%E9%87%8E%E9%84%89%E9%BE%8D%E7%94%B0%E6%9D%91%E9%BE%8D%E9%A6%AC%E8%B7%AF95%E5%B7%B717%E8%99%9F" target="_blank" rel="noopener noreferrer">開啟 Google 地圖導航 <span aria-hidden="true">↗</span></a>
+
+  <div class="travel-options">
+    <section class="travel-confirmed">
+      <h3>搭火車</h3>
+      <p>從臺東車站搭臺鐵至鹿野站，車程約 15～20 分鐘。出站後搭計程車到松風約 6 分鐘，輕裝步行約 40 分鐘。</p>
+      <a href="https://tip.railway.gov.tw/tra-tip-web/tip/tip001/tip112/gobytime" target="_blank" rel="noopener noreferrer">查詢臺鐵當日車次 <span aria-hidden="true">↗</span></a>
+    </section>
+    <section class="travel-confirmed">
+      <h3>騎單車</h3>
+      <p>鹿野站設有 YouBike 站。輕裝旅人可騎至龍田大草坪站還車，再步行前往松風。</p>
+      <a href="https://www.youbike.com.tw/region/taitung/stations/" target="_blank" rel="noopener noreferrer">查看即時車輛與空位 <span aria-hidden="true">↗</span></a>
+    </section>
+    <section class="travel-confirmed">
+      <h3>自行開車或騎車</h3>
+      <p>以「松風民宿」或上方地址導航。住宿附近設有免費公共停車設施，不需預約。停車位置請於入住前向松風確認。</p>
+    </section>
+    <section class="travel-confirmed">
+      <h3>大眾運輸提醒</h3>
+      <p>台灣好行縱谷鹿野線在非熱氣球季仍有班次，但平時路線未停靠龍田。前往松風以「臺鐵鹿野站轉乘」較直接。</p>
+      <a href="https://www.taiwantrip.com.tw/Frontend/Bustime/TimeTable/R0012" target="_blank" rel="noopener noreferrer">台灣好行官方時刻表 <span aria-hidden="true">↗</span></a>
+    </section>
+  </div>
+
+  <div class="travel-confirmed">
+    <h3>機場接駁</h3>
+    <p>松風沒有提供機場接駁服務，請在出發前自行安排往返交通。</p>
+  </div>
+  <div class="access-note"><h3>同行長輩或有行動需求？</h3><p>二樓有一間附私人衛浴的雙人房。二樓四人上下舖房與三樓雙人房使用房門外的共用衛浴。</p><p>如有同行長輩、輪椅使用或其他行動需求，請於預訂前確認樓層動線、合適房型與可提供的協助。</p></div>
+  <div class="travel-sources">
+    <h3>資料來源</h3>
+    <ul>
+      <li><a href="https://twpic.taiwanstay.net.tw/TSA/web_page/TSA020200.jsp?hohi_id=36521" target="_blank" rel="noopener noreferrer">觀光署旅宿資料</a></li>
+      <li><a href="https://www.youbike.com.tw/region/taitung/news/status/685cad63b8114eedbb0ec455/" target="_blank" rel="noopener noreferrer">YouBike 鹿野車站公告</a></li>
+      <li><a href="https://www.youbike.com.tw/region/taitung/news/status/684aa1743dad0b2f9f0e4b33/" target="_blank" rel="noopener noreferrer">YouBike 龍田大草坪站公告</a></li>
+    </ul>
+  </div>
+</dialog>
+
+<dialog id="room-gallery" class="room-gallery" aria-labelledby="gallery-title" aria-describedby="gallery-note">
+  <button class="dialog-close" type="button" data-close aria-label="關閉房型介紹" autofocus>×</button>
+  <div class="room-details-layout">
+    <div class="gallery-media"><figure class="gallery-viewport" aria-roledescription="輪播" aria-label="房間實景照片"><img id="gallery-photo" src="assets/rooms/2f-double-private-bed-front.webp" alt="雙人房內的木質床頭與雙人床" width="1448" height="1086" draggable="false"><button class="gallery-arrow gallery-prev" type="button" aria-label="上一張照片">‹</button><button class="gallery-arrow gallery-next" type="button" aria-label="下一張照片">›</button></figure><div class="gallery-meta"><p id="gallery-caption">雙人房・床鋪正面</p><span id="gallery-counter" aria-live="polite" aria-atomic="true">1 / 2</span></div><div class="gallery-thumbnails" role="group" aria-label="選擇房間照片"></div><p class="gallery-hint">點選縮圖、左右切換，或在照片上左右滑動查看。</p></div>
+    <div class="gallery-information"><p class="dialog-kicker" id="gallery-floor">2F · 二樓</p><h2 id="gallery-title">雙人房－附私人衛浴</h2><div class="room-tags" id="gallery-tags"></div><p class="gallery-bed" id="gallery-bed"></p><p class="gallery-description" id="gallery-description"></p><div class="gallery-facility-folds">
+      <details class="gallery-facility-fold">
+        <summary id="gallery-bathroom-title">私人衛浴與用品</summary>
+        <ul class="room-facility-list" id="gallery-bathroom-list"></ul>
+      </details>
+      <details class="gallery-facility-fold">
+        <summary>設施與服務</summary>
+        <ul class="room-facility-list" id="gallery-facility-list"></ul>
+      </details>
+    </div>
+    <details class="gallery-cabinet-card">
+      <summary>
+        <img src="assets/amenity-cabinet/closed.webp" alt="" width="108" height="72" loading="lazy">
+        <span class="gallery-cabinet-card-copy"><strong>松風備品櫃</strong><span>客房不附牙刷與牙膏，可於備品櫃選購。</span></span>
+        <span class="gallery-cabinet-card-action"><span class="cabinet-action-open">查看抽屜</span><span class="cabinet-action-close">收合抽屜</span></span>
+      </summary>
+      <div id="gallery-cabinet"></div>
+    </details>
+    <p class="gallery-access-note" id="gallery-access" hidden></p><p class="gallery-note" id="gallery-note">二樓雙人房附私人衛浴。</p><p class="gallery-policy"><strong>吸菸政策：</strong>禁菸<br><strong>飲水提醒：</strong>不提供免費瓶裝水，一樓設有飲水機，可自行取用。</p><div class="gallery-booking" id="gallery-booking" aria-label="房型價格與空房詢問"></div></div>
+  </div>
+</dialog>
+<dialog id="contact-dialog" aria-labelledby="contact-title"><button type="button" class="dialog-close" data-close aria-label="關閉聯絡我們">×</button><p class="dialog-kicker">松風民宿 · 聯絡我們</p><h2 id="contact-title">與松風聯絡</h2><p class="dialog-intro">詢問空房或安排住宿，歡迎透過以下方式與我們聯絡。</p><div class="contact-options"><a class="contact-option" href="https://www.facebook.com/p/%E6%9D%BE%E9%A2%A8-61572934135345/" target="_blank" rel="noopener noreferrer"><span>Facebook</span><strong>松風粉絲專頁 <span aria-hidden="true">↗</span></strong></a><a class="contact-option" href="tel:+886987425930"><span>聯絡電話</span><strong>0987 425 930</strong></a><div class="contact-option"><span>訂房 LINE</span><div class="line-contact"><span>LINE ID：<strong>nona7688</strong></span><a class="open-line" href="https://line.me/ti/p/~nona7688" target="_blank" rel="noopener noreferrer" aria-label="前往 LINE 加入 nona7688 為好友">前往 LINE 加入好友 <span aria-hidden="true">↗</span></a></div></div></div><address class="contact-address"><span>松風民宿｜台東縣合法民宿2160號</span><a href="https://www.google.com/maps/search/?api=1&query=955%E8%87%BA%E6%9D%B1%E7%B8%A3%E9%B9%BF%E9%87%8E%E9%84%89%E9%BE%8D%E7%94%B0%E6%9D%91%E9%BE%8D%E9%A6%AC%E8%B7%AF95%E5%B7%B717%E8%99%9F" target="_blank" rel="noopener noreferrer">955臺東縣鹿野鄉龍田村龍馬路95巷17號 ↗</a></address></dialog>
 </body></html>

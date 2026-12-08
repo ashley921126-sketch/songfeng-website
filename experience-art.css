@@ -1,0 +1,157 @@
+.journal-plans.journal-illustrated-plans,
+.experience-content-block.trip-illustration-section {
+  padding: clamp(18px, 3.2vw, 38px);
+  background: transparent;
+  border: 0;
+}
+.journal-plans.journal-illustrated-plans {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+.trip-illustration-section h2 { margin-bottom: 16px; }
+.trip-illustration-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(14px, 3vw, 30px);
+  width: min(100%, 760px);
+  margin-inline: auto;
+}
+.trip-illustration-grid > a.trip-illustration-card {
+  display: flex;
+  align-items: end;
+  justify-content: stretch;
+  position: relative;
+  isolation: isolate;
+  min-height: 210px;
+  aspect-ratio: 4 / 3;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #3f4b36;
+  color: #fffaf0;
+  text-decoration: none;
+}
+.trip-illustration-grid > a.trip-illustration-card:first-child {
+  margin-top: clamp(25px, 4vw, 48px);
+}
+.trip-illustration-card > img {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.trip-illustration-card::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: "";
+  background: linear-gradient(180deg, transparent 22%, #202a1d88 52%, #121b13f5 100%);
+}
+.trip-illustration-copy {
+  display: grid;
+  gap: 3px;
+  width: 100%;
+  padding: clamp(12px, 2vw, 20px);
+}
+.trip-illustration-status { color: #fff0d3; font-size: 13px; line-height: 1.55; }
+.trip-illustration-copy strong {
+  font: 650 clamp(21px, 2.2vw, 27px)/1.4 var(--serif);
+  text-wrap: balance;
+}
+.trip-illustration-copy p {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.trip-illustration-link {
+  display: inline-flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 3px;
+  font-size: 14px;
+  font-weight: 650;
+}
+.trip-illustration-card:is(:hover, :focus-visible) .trip-illustration-link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.trip-illustration-card:focus-visible {
+  outline: 2px solid var(--pine);
+  outline-offset: 3px;
+}
+@media (max-width: 600px) {
+  .trip-illustration-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    max-width: 420px;
+  }
+  .trip-illustration-grid > a.trip-illustration-card {
+    width: 91%;
+    min-height: 172px;
+    aspect-ratio: 1.85;
+    justify-self: end;
+  }
+  .trip-illustration-grid > a.trip-illustration-card:first-child {
+    justify-self: start;
+    margin-top: 0;
+    width: 100%;
+    min-height: 186px;
+  }
+}
+
+.slow-routes {
+  scroll-margin-top: 100px;
+}
+
+.trip-illustration-grid.slow-route-cards {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: 100%;
+  gap: clamp(14px, 2vw, 24px);
+}
+
+.trip-illustration-grid.slow-route-cards > a.trip-illustration-card {
+  grid-row: auto;
+  align-self: stretch;
+  justify-self: stretch;
+  width: 100%;
+  min-height: 170px;
+  margin-top: 0;
+  aspect-ratio: 6 / 5;
+}
+
+.slow-route-cards > a.trip-illustration-card:last-child img {
+  object-position: center 55%;
+}
+
+.trip-illustration-grid--single {
+  grid-template-columns: minmax(0, 1fr);
+  width: min(100%, 460px);
+  margin-inline: 0 auto;
+}
+
+.trip-illustration-grid--single > a.trip-illustration-card:first-child {
+  margin-top: 0;
+  aspect-ratio: 1.85;
+}
+
+@media (max-width: 720px) {
+  .trip-illustration-grid.slow-route-cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(16px, 3vw, 30px);
+    max-width: 460px;
+  }
+
+  .trip-illustration-grid.slow-route-cards > a.trip-illustration-card { aspect-ratio: 1.55; }
+}
+
+.home-itinerary-intro h3 {
+  margin: 0 0 5px;
+  color: var(--pine);
+  font: 650 clamp(20px, 2.3vw, 27px)/1.4 var(--serif);
+}

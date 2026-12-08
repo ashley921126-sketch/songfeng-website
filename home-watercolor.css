@@ -1,0 +1,84 @@
+.journal-home .hero-carousel {
+  --home-photo-inset: clamp(13px, 2.9vw, 43px);
+  background: #eee2c9 url("xinyuan-paper.webp") repeat;
+}
+
+.journal-home .hero-carousel-track {
+  clip-path: polygon(
+    3% 4.4%, 18% 3.6%, 36% 4.7%, 54% 3.7%, 72% 4.9%, 96.8% 3.8%,
+    96.5% 25%, 97.5% 45%, 96.2% 67%, 97% 94.7%,
+    78% 95.8%, 64% 94.4%, 47% 95.8%, 27% 94.7%, 3.4% 95.7%,
+    3.8% 74%, 2.6% 52%, 3.7% 28%
+  );
+}
+.journal-home .hero-carousel > figcaption {
+  top: var(--home-photo-inset);
+  right: var(--home-photo-inset);
+  max-width: calc(100% - 2 * var(--home-photo-inset));
+}
+
+.home-paper-band {
+  max-width: 1600px;
+  margin: 0 auto;
+  background:
+    linear-gradient(180deg, #f5eedc30 55%, var(--cream) 100%),
+    #eee4ce url("xinyuan-paper.webp") repeat;
+}
+.home-ridge {
+  height: clamp(92px, 12vw, 168px);
+  overflow: hidden;
+}
+.home-ridge img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+  mask-image: linear-gradient(180deg, transparent 0%, #000 24%, #000 61%, transparent 100%);
+  opacity: .74;
+}
+.journal-home .home-paper-band .journal-plans-section { padding-block-start: 4px; }
+.home-paper-band .journal-plans {
+  background: #f9f6eae8;
+  border-left-color: #7d895f;
+}
+
+.journal-spread .home-walk-art {
+  overflow: hidden;
+  isolation: isolate;
+  background: #d2dcc3;
+}
+.journal-spread .home-walk-road { object-position: 55% 68%; }
+.home-walk-postcard {
+  position: absolute;
+  z-index: 1;
+  right: 7%;
+  bottom: 12%;
+  width: 45%;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  transform: rotate(-4deg);
+  border: clamp(5px, 1vw, 12px) solid #f2e8d1;
+  box-shadow: 0 8px 24px #182f2780;
+}
+.journal-spread .home-walk-postcard > img { object-position: center; }
+.journal-spread .home-walk-postcard .home-walk-balloon {
+  inset: auto;
+  height: auto;
+  object-fit: contain;
+}
+.journal-spread .home-walk-postcard .is-amber { width: 13%; left: 57%; top: 12%; }
+.journal-spread .home-walk-postcard .is-green { width: 8%; left: 76%; top: 17%; }
+.journal-spread .home-walk-art figcaption {
+  z-index: 2;
+  background: #f8eed8;
+  color: #294134;
+  font-size: 13px;
+}
+
+@media (max-width: 620px) {
+  .journal-home .hero-carousel { --home-photo-inset: 17px; }
+  .home-ridge img { object-position: 62% 55%; }
+  .home-walk-postcard { width: 47%; bottom: 14%; }
+  .journal-spread .home-walk-art figcaption { font-size: 12px; }
+}

@@ -1,0 +1,11 @@
+.walk-route-page .slow-routes > h2,
+.walk-activity-page h1 {
+  color: var(--pine);
+  font: 650 clamp(32px, 4.6vw, 59px)/1.35 var(--serif);
+  margin: 0 0 11px;
+}
+
+.walk-route-page, .walk-activity-page { padding-top: 0; }
+.walk-route-page .slow-routes,
+.walk-activity-page .longtian-topic { padding-top: 20px; }
+.walk-route-page .walk-page-intro { margin: 0 0 24px; }

@@ -1,0 +1,48 @@
+.amenity-cabinet {
+  display: grid;
+  grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr);
+  align-items: center;
+  gap: clamp(16px,4vw,54px);
+  margin: clamp(38px,6vw,80px) auto 0;
+  max-width: 1160px;
+  padding: clamp(18px,4vw,54px);
+  scroll-margin-top: 100px;
+  border: 1px solid #c9ccb4;
+  background: #f3ecda url("xinyuan-paper.webp") repeat;
+  color: #293f33;
+}
+.cabinet-copy h3 { margin: 0 0 10px; font: 500 clamp(29px,4vw,50px)/1.35 var(--serif); }
+.cabinet-copy p { margin: 0 0 9px; line-height: 1.75; }
+.cabinet-instruction { color: #4a5848; font-size: 15px; }
+.cabinet-controls { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+.amenity-cabinet .cabinet-controls button {
+  min-height: 44px;
+  padding: 5px 11px;
+  border: 1px solid #818f72;
+  border-radius: 16px;
+  color: #293f33;
+  background: #fff9ec;
+  font: 600 14px/1.4 var(--body);
+  cursor: pointer;
+}
+.amenity-cabinet .cabinet-controls button[aria-pressed="true"] { background: #304b3a; color: #fff9ec; }
+.amenity-cabinet figure { min-width: 0; margin: 0; }
+.amenity-cabinet figcaption { margin-top: 5px; color: #425744; font-size: 14px; }
+.cabinet-photo { position: relative; background: #fff; }
+.cabinet-photo img { display: block; width: 100%; height: auto; }
+.amenity-cabinet .cabinet-hotspot {
+  position: absolute;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.cabinet-hotspot:focus:not(:focus-visible) { outline: none; }
+.cabinet-hotspot:focus-visible { outline: 2px solid #304b3a; outline-offset: -3px; }
+.cabinet-hotspot[data-drawer="cotton-swabs"] { inset: 25% 67% 53% 7%; }
+.cabinet-hotspot[data-drawer="razor"] { inset: 25% 42% 53% 34%; }
+.cabinet-hotspot[data-drawer="toothpaste"] { inset: 25% 16% 53% 59%; }
+.cabinet-hotspot[data-drawer="towel"] { inset: 48% 55% 32% 7%; }
+.cabinet-hotspot[data-drawer="bamboo-toothbrush"] { inset: 48% 16% 32% 46%; }
+.cabinet-hotspot[data-drawer="muji-towel"] { inset: 70% 16% 10% 7%; }
+#guide-dialog .cabinet-link { text-decoration: underline; text-underline-offset: 3px; color: var(--pine); font-weight: 700; }
+@media (max-width: 760px) { .amenity-cabinet { grid-template-columns: minmax(0,1fr); } }

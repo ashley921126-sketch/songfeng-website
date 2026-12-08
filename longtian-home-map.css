@@ -1,0 +1,116 @@
+.journal-spread.longtian-home {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: clamp(9px, 2vw, 34px);
+  align-items: center;
+  min-height: 0;
+  padding: clamp(22px, 3.2vw, 47px);
+  color: #314a35;
+  background: none;
+  scroll-margin-top: 110px;
+}
+
+.longtian-home::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(108deg, #e4e9d8 0%, #ebeee1 60%, #e5e9db 100%);
+  clip-path: polygon(0 .9%, 11% 0, 32% 1.2%, 54% .25%, 78% 1.5%, 96% .4%, 100% 1.05%, 100% 99%, 79% 100%, 54% 98.8%, 29% 99.9%, 9% 99.3%, 0 100%);
+}
+
+.longtian-home .longtian-home-map {
+  min-height: 0;
+  aspect-ratio: auto;
+  overflow: visible;
+}
+
+.longtian-home .longtian-home-map img {
+  position: static;
+  width: 100%;
+  height: auto;
+  max-height: 455px;
+  object-fit: contain;
+}
+
+.longtian-home .longtian-home-map figcaption {
+  position: static;
+  width: fit-content;
+  margin-inline-start: 3px;
+  padding: 0;
+  background: none;
+  color: #4d6049;
+  font: 400 .75rem/1.5 var(--body);
+}
+
+.longtian-home-map figcaption a {
+  text-decoration: underline;
+  text-decoration-color: #839078;
+  text-underline-offset: .22em;
+}
+
+.longtian-home .longtian-home-copy {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(27px, 4vw, 54px) clamp(18px, 3.8vw, 55px) clamp(24px, 3vw, 43px);
+  filter: drop-shadow(0 7px 12px #314a3512);
+}
+
+.longtian-home-copy::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: #fffdf6;
+  clip-path: polygon(1% 0, 32% 0, 54% 4%, 78% .5%, 100% 0, 98.6% 48%, 100% 100%, 0 100%, 1.5% 43%);
+}
+
+.longtian-home-copy .brand-eyebrow {
+  color: #566845;
+}
+
+.longtian-home-copy h3 {
+  margin-block: 5px 11px;
+  font-size: clamp(30px, 4.4vw, 55px);
+}
+
+.longtian-home .longtian-home-copy > p:not(.brand-eyebrow) {
+  max-width: 26em;
+  color: #3e5141;
+  font-size: clamp(16px, 1.5vw, 19px);
+  line-height: 1.8;
+}
+
+.longtian-home .longtian-home-copy .button {
+  display: flex;
+  width: fit-content;
+  min-height: 44px;
+  justify-content: space-between;
+  gap: 15px;
+  margin: clamp(16px, 2.6vw, 29px) 0 0 auto;
+  padding: 7px 17px;
+  border: 1px solid #314a35;
+  border-radius: 999px;
+  color: #fffdf6;
+  background: #314a35;
+}
+
+.longtian-home .longtian-home-copy .button:hover {
+  background: #405a40;
+}
+
+@media (max-width: 720px) {
+  .journal-spread.longtian-home {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding: 14px clamp(12px, 4vw, 24px) 20px;
+  }
+  .longtian-home .longtian-home-map img {
+    max-height: 340px;
+  }
+  .longtian-home .longtian-home-copy {
+    padding: 24px 18px 20px;
+  }
+}

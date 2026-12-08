@@ -1,0 +1,100 @@
+.partner-feature {
+  --partner-ink: #293e30;
+  --partner-wood: #55493a;
+  max-width: 1160px;
+  margin: clamp(42px, 5.6vw, 84px) auto 0;
+  padding: clamp(25px, 5.5vw, 76px) clamp(20px, 6.6vw, 90px) clamp(24px, 5.4vw, 72px);
+  scroll-margin-top: clamp(82px, 10vw, 145px);
+  color: var(--partner-ink);
+  background:
+    linear-gradient(125deg, #fff7e7a6, transparent 55%, #b59b5c20),
+    #ede1c4 url("xinyuan-paper.webp") repeat;
+}
+
+.partner-feature-layout,
+.partner-product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(12px, 2vw, 25px);
+  max-width: 920px;
+  margin-inline: auto;
+}
+
+.partner-feature-intro {
+  grid-column: span 2;
+  align-self: center;
+}
+.partner-feature-intro h1 {
+  margin: 0;
+  color: var(--partner-ink);
+  font: 600 clamp(15px, 1.4vw, 18px)/1.35 var(--body);
+  letter-spacing: .12em;
+}
+.partner-feature-intro h1 span {
+  display: block;
+  margin-block-start: 5px;
+  font: 600 clamp(46px, 6.1vw, 82px)/1.07 var(--serif);
+  letter-spacing: .035em;
+}
+.partner-feature-intro p {
+  max-width: 24em;
+  margin: 14px 0 21px;
+  color: #3e4939;
+  font: 400 clamp(16px, 1.42vw, 19px)/1.72 var(--body);
+}
+.partner-feature .partner-feature-inquiry {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 44px;
+  padding: 8px 11px 8px 17px;
+  border: 0;
+  border-radius: 999px;
+  color: #fff8e9;
+  background: var(--partner-ink);
+  font: 600 15px/1.4 var(--body);
+  cursor: pointer;
+}
+.partner-feature-inquiry:hover { background: #415641; }
+.partner-feature-inquiry:focus-visible {
+  outline: 2px solid var(--partner-wood);
+  outline-offset: 4px;
+}
+.partner-feature-inquiry span {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff8e925;
+  font-size: 17px;
+}
+
+.partner-product {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #fbf4e5;
+  box-shadow: 0 8px 23px #513c2323;
+}
+.partner-product img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
+}
+.partner-product figcaption {
+  padding: 10px 11px 13px;
+  color: var(--partner-ink);
+  font: 600 clamp(14px, 1.4vw, 18px)/1.4 var(--body);
+}
+.partner-product-grid { margin-block-start: clamp(12px, 2vw, 25px); }
+
+@media (max-width: 700px) {
+  .partner-feature-layout,
+  .partner-product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .partner-feature-intro { margin-bottom: 8px; }
+  .partner-feature-intro p { margin-block: 11px 15px; }
+}

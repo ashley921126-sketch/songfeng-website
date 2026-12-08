@@ -1,0 +1,132 @@
+.longtian-places {
+  scroll-margin-block-start: 96px;
+}
+
+.longtian-places > h2 {
+  color: var(--pine);
+  font: 650 clamp(23px, 3vw, 33px)/1.4 var(--serif);
+}
+
+.longtian-places > h2 span {
+  display: inline-block;
+  margin-inline-start: .25em;
+  color: #536047;
+  font: 600 .55em/1.4 var(--body);
+  white-space: nowrap;
+}
+
+.longtian-places .walk-route-note {
+  margin-block-start: clamp(16px, 2.4vw, 24px);
+}
+
+.longtian-topic .longtian-places > p {
+  max-width: 43em;
+  margin: 7px 0 clamp(15px, 2.3vw, 25px);
+  color: var(--muted);
+  font: 400 clamp(15px, 1.35vw, 17px)/1.75 var(--body);
+}
+
+.longtian-places-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(10px, 1.6vw, 18px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.longtian-place-card {
+  display: flex;
+  height: 100%;
+  min-width: 0;
+  flex-direction: column;
+  border-radius: 8px;
+  background: #f4f5ed;
+  color: var(--pine);
+  box-shadow: 0 4px 13px #314a3518;
+}
+
+.longtian-place-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 55%;
+  height: auto;
+  border-radius: 8px 8px 0 0;
+}
+
+.longtian-place-image:focus-visible {
+  z-index: 1;
+}
+
+.longtian-place-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 5px;
+  padding: clamp(10px, 1.55vw, 19px);
+  font: 400 clamp(14px, 1.3vw, 16px)/1.48 var(--body);
+  overflow-wrap: anywhere;
+}
+
+.longtian-place-copy h4 {
+  margin: 0;
+  color: var(--pine);
+  font: 700 clamp(15px, 1.65vw, 21px)/1.42 var(--body);
+}
+
+.longtian-place-alias {
+  color: #52604c;
+  font-size: .875em;
+}
+
+.longtian-place-highlight {
+  color: #6b552b;
+  font: 650 .78em/1.35 var(--body);
+  letter-spacing: .05em;
+}
+
+.longtian-topic .longtian-place-description {
+  margin: 4px 0 0;
+  color: #425343;
+  font: 400 clamp(14px, 1.25vw, 16px)/1.72 var(--body);
+}
+
+.longtian-place-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1px 14px;
+  margin-block-start: auto;
+  padding-block-start: 4px;
+}
+
+.longtian-place-links a {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  gap: .25em;
+  color: #425343;
+  font: 500 .875em/1.35 var(--body);
+  text-decoration: underline;
+  text-underline-offset: .19em;
+}
+
+.longtian-place-links .longtian-place-map {
+  color: var(--pine);
+  font-weight: 700;
+}
+
+.longtian-place-links a:hover {
+  color: #695326;
+}
+
+.longtian-place-card--text {
+  border-top: 2px solid #91a66d;
+}
+
+@media (max-width: 800px) {
+  .longtian-places-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

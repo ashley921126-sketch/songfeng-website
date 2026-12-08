@@ -1,0 +1,132 @@
+
+.exterior-home { grid-template-areas: "copy exterior"; }
+.exterior-home > .hero-copy { grid-area: copy; }
+.exterior-home > .hero-exterior {
+  grid-area: exterior;
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: auto;
+  min-height: 0;
+  padding: clamp(12px, 1.8vw, 30px);
+  background: #eee2c9 url("xinyuan-paper.webp") repeat;
+}
+.hero-exterior > img { width: 100%; height: auto; }
+.hero-exterior > figcaption { position: absolute; right: clamp(12px, 1.8vw, 30px); bottom: clamp(12px, 1.8vw, 30px); }
+@media (max-width: 760px) {
+  .exterior-home { grid-template-columns: minmax(0, 1fr); grid-template-areas: "exterior" "copy"; }
+  .exterior-home > .hero-copy { min-height: 0; padding: 32px var(--gutter) 30px; }
+}
+
+.about-hero h1 { white-space: normal; }
+.about-hero .hero-copy > .about-hero-quote { margin-top: 22px; }
+.about-hero .hero-copy > .about-hero-description { margin-top: 8px; max-width: 28em; }
+@media (max-width: 760px) {
+  .about-hero .hero-copy > .hero-eyebrow { margin-bottom: 14px; }
+  .about-hero .hero-copy > .about-hero-quote { margin-top: 14px; }
+  .about-hero .hero-copy > .about-hero-description { margin-top: 5px; }
+  .about-hero .hero-actions { margin-top: 18px; }
+}
+
+.about-carousel-band {
+  display: grid;
+  grid-template-columns: minmax(0, 44fr) minmax(0, 56fr);
+  max-width: 1600px;
+  margin-inline: auto;
+  padding: clamp(18px, 3.4vw, 46px) var(--gutter);
+  background: #eee2c9 url("xinyuan-paper.webp") repeat;
+  scroll-margin-top: 95px;
+}
+.about-carousel-copy {
+  align-content: center;
+  container-type: inline-size;
+  padding: clamp(22px, 3vw, 48px);
+  color: var(--cream);
+  background: var(--pine);
+}
+.about-carousel-copy > .hero-eyebrow {
+  margin: 0 0 clamp(12px, 2vw, 28px);
+  color: var(--gold);
+  font: 500 clamp(11px, 1.12vw, 15px)/1.8 var(--body);
+  letter-spacing: .17em;
+}
+.about-carousel-copy > h2 {
+  margin: 0;
+  color: inherit;
+  font-size: clamp(24px, 8.6cqi, 52px);
+  line-height: 1.48;
+  letter-spacing: .025em;
+}
+.about-carousel-copy > p:last-child {
+  margin: clamp(16px, 2.1vw, 30px) 0 0;
+  color: inherit;
+  font: clamp(14px, 1.34vw, 19px)/1.8 var(--body);
+}
+.journal-home .about-carousel {
+  position: relative;
+  min-height: 0;
+  height: 100%;
+  width: 100%;
+  aspect-ratio: 5 / 3;
+  margin: 0;
+  background: transparent;
+}
+@media (max-width: 760px) {
+  .about-carousel-band { grid-template-columns: minmax(0, 1fr); padding: 18px 12px 20px; }
+  .journal-home .about-carousel { height: auto; aspect-ratio: 4 / 3; }
+}
+#experiences .journal-illustrated-plans { padding-block-end: clamp(12px, 2vw, 24px); }
+@media (min-width: 721px) {
+  #experiences .journal-illustrated-plans { padding-inline: clamp(12px, 1.5vw, 24px); }
+}
+#experiences .workshop-banner {
+  width: 100%;
+  min-width: 0;
+  margin: 0 auto;
+  scroll-margin-top: 110px;
+}
+#experiences .workshop-banner-link {
+  position: relative;
+  display: block;
+  padding: 0;
+  border-radius: 8px;
+  text-decoration: none;
+}
+#experiences .workshop-banner-link:focus-visible {
+  outline: 2px solid var(--pine);
+  outline-offset: 4px;
+}
+#experiences .workshop-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 18 / 5;
+  object-fit: cover;
+  border-radius: inherit;
+}
+#experiences .workshop-banner-cta {
+  position: absolute;
+  inset-inline-start: 4%;
+  inset-block-start: 68%;
+  min-height: 52px;
+  padding: 10px 24px;
+  font-size: 17px;
+}
+#experiences .workshop-banner-link:is(:hover, :focus-visible) .workshop-banner-cta {
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+@media (max-width: 720px) {
+  #experiences .workshop-banner { max-width: 460px; }
+  #experiences .workshop-banner img { aspect-ratio: 33 / 10; }
+}
+@media (max-width: 900px) {
+  #experiences .workshop-banner-cta {
+    inset-block: auto 7%;
+    min-height: clamp(27px, 7.8vw, 42px);
+    gap: .45em;
+    padding: 4px clamp(12px, 2vw, 18px);
+    font-size: clamp(12px, 3.5vw, 16px);
+    line-height: 1.35;
+  }
+}

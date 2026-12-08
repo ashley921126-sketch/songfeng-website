@@ -1,0 +1,110 @@
+
+.workshop-posters {
+  margin-block: clamp(24px, 4vw, 48px);
+}
+
+.workshop-poster-list {
+  display: grid;
+  gap: clamp(16px, 2.5vw, 28px);
+}
+
+.workshop-poster {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--pine);
+  background: #fcfbf5;
+  text-decoration: none;
+  scroll-margin-top: 24px;
+}
+
+.workshop-poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 1;
+}
+
+.workshop-poster-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 14px;
+  padding: 10px clamp(12px, 2vw, 20px);
+}
+
+.workshop-poster-label strong {
+  font: 650 clamp(17px, 2vw, 22px)/1.45 var(--serif);
+}
+
+.workshop-poster .workshop-poster-enlarge {
+  min-height: 44px;
+  margin-inline-start: auto;
+  padding: 8px 16px;
+  gap: 10px;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.workshop-poster:is(:hover, :focus-visible) .workshop-poster-enlarge {
+  background: #f6c75d;
+}
+
+.workshop-poster:focus-visible {
+  outline: 2px solid var(--pine);
+  outline-offset: 3px;
+}
+
+
+.workshop-posters-guide {
+  margin: -4px 0 18px;
+  font: 16px/1.75 var(--body);
+  color: var(--muted);
+}
+
+.workshop-poster-detail {
+  margin: 0;
+  background: var(--cream);
+}
+
+.workshop-poster-bar {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--cream);
+  border-bottom: 1px solid var(--line);
+}
+
+.workshop-poster-bar-inner,
+.workshop-poster-sheet {
+  width: min(calc(100% - 2 * var(--gutter)), 680px);
+  margin-inline: auto;
+}
+
+.workshop-poster-bar-inner { padding-block: 10px; }
+
+.workshop-poster-bar .workshop-poster-back {
+  min-height: 44px;
+  padding: 8px 16px;
+  gap: 10px;
+  font-size: 15px;
+}
+
+.workshop-poster-sheet {
+  padding-block: clamp(20px, 3vw, 40px) 40px;
+}
+
+.workshop-poster-sheet h1 {
+  margin: 0 0 16px;
+  color: var(--pine);
+  font: 650 clamp(23px, 3vw, 34px)/1.45 var(--serif);
+}
+
+.workshop-poster-sheet img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+}

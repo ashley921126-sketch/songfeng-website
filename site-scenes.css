@@ -1,0 +1,108 @@
+.scene-backdrop {
+  position: relative;
+  isolation: isolate;
+  --scene-paper: #f5f1e6;
+  --scene-height: clamp(250px, 28vw, 390px);
+}
+.scene-backdrop::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto;
+  height: var(--scene-height);
+  pointer-events: none;
+  background:
+    linear-gradient(0deg, var(--scene-paper), transparent 36%),
+    linear-gradient(90deg, var(--scene-paper) 0%, #f5f1e6f5 32%, #f5f1e6bb 53%, #f5f1e625 84%),
+    var(--scene-image) var(--scene-position, center) / cover no-repeat;
+}
+.scene-rooms {
+  --scene-image: url("assets/rooms/double-04.jpg");
+  --scene-position: 54% 51%;
+}
+.scene-floors {
+  --scene-image: url("assets/scenes/stairs.webp");
+  --scene-position: 72% 42%;
+}
+.scene-local {
+  --scene-image: url("assets/landscapes/longtian-watercolor/valley.webp");
+  --scene-position: 57% 51%;
+  --scene-height: clamp(245px, 26vw, 350px);
+}
+.scene-arrival {
+  --scene-image: url("assets/scenes/sign.webp");
+  --scene-position: 62% 47%;
+}
+.scene-backdrop > .center-heading,
+.scene-backdrop > .journal-heading {
+  position: relative;
+  max-width: min(660px, 60%);
+  margin-inline: 0 auto;
+  text-align: left;
+}
+.scene-backdrop > .center-heading .heading-rule { margin-inline: 0 auto; }
+.scene-backdrop > .center-heading p,
+.scene-backdrop > .journal-heading p { max-width: 39em; }
+.scene-story .story-copy {
+  color: #2f4537;
+  background:
+    linear-gradient(135deg, #fff8e5a8, #f9f6ebf7 63%),
+    #ede4cc url("xinyuan-paper.webp") repeat;
+}
+.scene-story .story-copy h2,
+.scene-story .story-copy > p:not(.brand-eyebrow) { color: inherit; }
+.scene-story .story-copy > .brand-eyebrow { color: #61492b; }
+.scene-story .story-copy .heading-rule { background: #8a6439; }
+.scene-page {
+  background:
+    linear-gradient(180deg, #f6f2e7ec 15%, #f8f5ebcf 55%, #f8f5eb 100%),
+    #eee4cc url("xinyuan-paper.webp") repeat;
+}
+
+.scene-tea-cover { position: relative; isolation: isolate; }
+.scene-tea-cover img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 66% 55%;
+}
+.scene-tea-cover figcaption { position: absolute; z-index: 1; }
+.scene-page-longtian { --scene-ending-image: url("assets/landscapes/longtian-watercolor/valley.webp"); }
+.scene-page-tea { --scene-ending-image: url("assets/scenes/tea-watercolor.webp"); }
+.scene-page-stay { --scene-ending-image: url("assets/rooms/double-04.jpg"); }
+.scene-page .scene-ending {
+  background:
+    linear-gradient(90deg, #edf0e3 2%, #edf0e3f9 34%, #edf0e3c2 67%, #edf0e32a 100%),
+    var(--scene-ending-image) right 53% / cover no-repeat;
+}
+.scene-page .scene-ending > p { max-width: 34em; }
+.scene-footer {
+  background:
+    linear-gradient(90deg, #253e32 0%, #253e32f5 46%, #253e32e0 100%),
+    url("assets/landscapes/longtian-watercolor/valley.webp") center 55% / cover no-repeat;
+}
+
+@media (max-width: 760px) {
+  .scene-backdrop { --scene-height: 242px; }
+  .journal-home .scene-backdrop,
+  .guest-faq-page .scene-backdrop { padding-top: 109px; }
+  .scene-backdrop::before {
+    background:
+      linear-gradient(0deg, var(--scene-paper) 0%, #f5f1e6cf 42%, #f5f1e600 79%),
+      var(--scene-image) var(--scene-position, center) / cover no-repeat;
+  }
+  .scene-backdrop > .center-heading,
+  .scene-backdrop > .journal-heading {
+    max-width: 100%;
+    padding: 13px 14px;
+    background: #f8f4e8f2;
+  }
+  .scene-page .scene-ending {
+    padding-top: 91px;
+    background:
+      linear-gradient(0deg, #edf0e3 0%, #edf0e3fc 71%, #edf0e359 92%, transparent),
+      var(--scene-ending-image) center 45% / cover no-repeat;
+  }
+}
